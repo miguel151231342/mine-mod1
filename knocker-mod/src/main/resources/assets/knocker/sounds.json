@@ -1,0 +1,53 @@
+{
+ "idle": {
+  "sounds": [
+   "knocker:mob/scary_knocker/idle/idle1",
+   "knocker:mob/scary_knocker/idle/idle2",
+   "knocker:mob/scary_knocker/idle/idle3"
+  ]
+ },
+ "spawn": {
+  "sounds": [
+   "knocker:mob/scary_knocker/idle/spawn1",
+   "knocker:mob/scary_knocker/idle/spawn2"
+  ]
+ },
+ "breath": {
+  "sounds": [
+   "knocker:mob/scary_knocker/idle/breath",
+   "knocker:mob/scary_knocker/idle/breath",
+   "knocker:mob/scary_knocker/idle/breath",
+   "knocker:mob/scary_knocker/idle/breath",
+   "knocker:mob/scary_knocker/idle/breath",
+   "knocker:mob/scary_knocker/idle/breath",
+   "knocker:mob/scary_knocker/idle/breath",
+   "knocker:mob/scary_knocker/idle/whistle1",
+   "knocker:mob/scary_knocker/idle/whistle2",
+   "knocker:mob/scary_knocker/idle/whistle3",
+   "knocker:mob/scary_knocker/idle/whistle4",
+   "knocker:mob/scary_knocker/idle/whistle5",
+   "knocker:mob/scary_knocker/idle/whistle6",
+   "knocker:mob/scary_knocker/idle/whistle7",
+   "knocker:mob/scary_knocker/idle/whistle8"
+  ]
+ },
+ "scare": {
+  "sounds": [
+   "knocker:mob/scary_knocker/idle/scare"
+  ]
+ },
+ "door": {
+  "sounds": [
+   "knocker:mob/scary_sounddoor/say/say1",
+   "knocker:mob/scary_sounddoor/say/say2",
+   "knocker:mob/scary_sounddoor/say/say3",
+   "knocker:mob/scary_sounddoor/say/say4"
+  ]
+ },
+ "window": {
+  "sounds": [
+   "knocker:mob/scary_sounddoor/say/say5",
+   "knocker:mob/scary_sounddoor/say/say6"
+  ]
+ }
+}

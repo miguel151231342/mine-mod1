@@ -1,0 +1,15 @@
+THE OBSESSED KNOCKER - Forge 1.20.1 (precisa do GeckoLib 4)
+
+COMPILAR PELO GITHUB (sem instalar nada)
+1. Crie um repositorio PRIVADO no GitHub.
+2. Envie o CONTEUDO desta pasta, incluindo a pasta oculta .github
+3. Aba Actions > build > Run workflow. Quando terminar, baixe o artefato "mod".
+
+COMPILAR NO PC: instale Java 17 e Gradle 8.8 e rode "gradle build" nesta pasta. O .jar sai em build/libs.
+
+INSTALAR: coloque o .jar e o GeckoLib (Forge 1.20.1) na pasta mods.
+
+TESTAR: /summon knocker:knocker de noite (de dia ele some). Use o item The Whisper para conversar.
+
+CONVERTIDO: modelo, textura, sons, falas, vinculo, modo pacifista, perseguicao, bater em portas/janelas.
+NAO CONVERTIDO: roubar baus, colocar fogo, arco, escalar, engatinhar, dormir na cama, interacoes com blocos.

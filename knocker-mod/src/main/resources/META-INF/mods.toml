@@ -1,0 +1,15 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="Todos os direitos do autor original do addon"
+[[mods]]
+modId="knocker"
+version="1.0.0"
+displayName="The Obsessed Knocker"
+logoFile="logo.png"
+description="Conversao para Java do addon The Obsessed Knocker"
+[[dependencies.knocker]]
+modId="geckolib"
+mandatory=true
+versionRange="[4.4,)"
+ordering="NONE"
+side="BOTH"
