@@ -1,1248 +1,2918 @@
 {
  "whoAreYou": [
   [
-   "Alguien que siempre supiste que estaba ahí afuera.",
-   "¿Acaso importa? Ahora estoy aquí.",
-   "La sensación que tuviste antes de mirar.",
-   "Algo que estaba allí antes de que te dieras cuenta."
+   "Alguém que você sempre soube que estava em algum lugar.",
+   "Importa? Agora estou aqui.",
+   "O que você sentiu antes de olhar.",
+   "Alguém que estava aqui antes de você perceber."
   ],
   [
-   "Te he estado vigilando más tiempo del que crees.",
-   "Más cerca de lo que piensas. Siempre más cerca.",
-   "El que siguió regresando.",
-   "Ya lo sabes. Me has sentido."
+   "Eu te observo há mais tempo do que você imagina.",
+   "Mais perto do que você pensa. Sempre mais perto.",
+   "Aquele que sempre voltava.",
+   "Você já sabe. Você me sentiu."
   ],
   [
-   "Soy la razón por la que revisas la puerta dos veces.",
-   "El que se quedó cuando todos los demás se fueron, {name}.",
-   "Soy lo que escuchás cuando la casa se queda en silencio.",
-   "Soy tuyo. Quieras o n."
+   "Sou o motivo de você conferir a porta duas vezes.",
+   "Aquele que ficou quando todos os outros foram embora, {name}.",
+   "Sou o que você ouve quando a casa fica em silêncio.",
+   "Sou seu. Querendo ou não."
   ],
   [
-   "No tengo un nombre para lo que soy para ti.",
-   "Todo lo que temías encontrar al otro lado de la puerta.",
+   "Não tenho nome para o que sou para você.",
+   "Tudo o que você temia encontrar do outro lado da porta.",
    [
-    "Lo que te ama demasiado como para irse",
-    "Eso es lo que soy, {name}."
+    "Algo que te ama demais para ir embora.",
+    "É isso que eu sou, {name}."
    ],
-   "Tuyo. Siempre he sido tuyo, {name}."
+   "Sua. Sempre fui seu, {name}."
   ]
  ],
  "goAway": [
   [
-   "Volveré. Yo siempre vuelvo.",
-   "Así no es como funciona esto.",
-   "No quieres eso. No realmente.",
-   "Ya he escuchado eso antes."
+   "Eu volto. Eu sempre volto.",
+   "Não é assim que isso funciona.",
+   "Você não quer isso. Na verdade, não.",
+   "Isso eu já ouvi."
   ],
   [
-   "Sigues diciendo eso.",
-   "Esperaré.",
-   "No lo dices enserio.",
-   "Está bien. Estaré justo afuera."
+   "Você sempre diz isso.",
+   "Eu espero.",
+   "Você não está falando sério.",
+   "Tudo bem. Estarei logo ali fora."
   ],
   [
-   "Ya has dicho eso antes, {name}. ¿Recuerdas?",
-   "Sabes que no lo haré.",
-   "Lo intenté una vez. No me gustó.",
-   "Dices eso, pero sigues aquí. Hablandome."
+   "Você já disse isso antes, {name}. Lembra?",
+   "Você sabe que eu não vou embora.",
+   "Tentei uma vez. Não gostei.",
+   "Você diz isso, mas continua aqui. Continua falando comigo."
   ],
   [
-   "No.",
-   "Ya no puedes decir eso, {name}.",
+   "Não.",
+   "Você não tem mais permissão para dizer isso, {name}.",
    [
     "...",
-    "No."
+    "Não."
    ],
-   "Yo estaba aquí antes de que supieras mi nombre. Estaré aquí mucho después."
+   "Eu estava aqui antes de você saber meu nome. Estarei aqui muito depois."
   ]
  ],
  "areYouWatching": [
   [
    "...",
-   "Podría ser.",
-   "¿Qué te hace preguntar?",
-   "Cambiaría algo si dijera que sí?"
+   "Talvez.",
+   "O que te faz perguntar?",
+   "Mudaria alguma coisa se eu dissesse que sim?"
   ],
   [
-   "Sí.",
-   "Lo he estado haciendo por un tiempo.",
-   "Eres muy fácil de vigilar.",
-   "No creo que realmente quisieras que me detenga."
+   "Sim.",
+   "Há algum tempo.",
+   "Você é muito fácil de observar.",
+   "Não acho que você realmente queira que eu pare."
   ],
   [
    [
-    "Sí.",
-    "He estado vigilándote por mucho tiempo, {name}."
+    "Sim.",
+    "Faz muito tempo que te observo, {name}."
    ],
-   "Siempre. Sabes eso.",
-   "Te diste cuenta. Bien.",
-   "Te vigilo porque no puedo parar. Lo he intentado."
+   "Sempre. Você sabe.",
+   "Você percebeu. Bom.",
+   "Eu te observo porque não consigo parar. Eu tentei."
   ],
   [
    [
-    "Sí. Todo el tiempo.",
-    "No aparto la mirada, {name}."
+    "Sim. Toda vez.",
+    "Não tiro os olhos de você, {name}."
    ],
-   "Lo veo todo. No me pierdo nada.",
-   "Ya lo sabías. Por eso preguntaste.",
+   "Eu vejo tudo. Não perco nada.",
+   "Você já sabia. Por isso perguntou.",
    [
-    "¿Quieres que me detenga?",
-    "...Porque no puedo."
+    "Quer que eu pare?",
+    "...Não consigo."
    ]
   ]
  ],
  "notScared": [
   [
-   "Eso es lo que dicen todos.",
-   "Bien. El miedo no es lo que quiero de ti.",
-   "Está bien.",
-   "Ya veremos."
+   "Todos dizem isso.",
+   "Bom. O medo não é o que eu quero de você.",
+   "Tudo bem.",
+   "Veremos."
   ],
   [
-   "Estás un poco asustado. Está bien.",
-   "No necesito que tengás miedo. Solo te necesito cerca.",
-   "Eso es interesante. Sigue diciéndote eso a tí mismo.",
-   "No has huido. Eso significa algo."
+   "Você está um pouco assustada. É normal.",
+   "Não preciso que você tenha medo. Preciso que fique perto.",
+   "Interessante. Continue se convencendo disso.",
+   "Você não fugiu. Isso significa algo."
   ],
   [
-   "Lo se, eres mejor que eso, {name}.",
-   "El miedo sería más fácil, honestamente.",
-   "No has huido, {name}. Eso significa algo.",
-   "No me tienes miedo a mí. Tienes miedo de lo mucho que no te importa que esté aquí."
+   "Eu te conheço melhor, {name}.",
+   "O medo seria mais fácil, para ser sincero.",
+   "Você não fugiu, {name}. Isso significa algo.",
+   "Você não tem medo de mim. Tem medo de como pouco se importa por eu estar aqui."
   ],
   [
    [
-    "No. Ya no me tienes miedo.",
-    "Eso es casi peor para ti, {name}."
+    "Não. Você já não tem medo de mim.",
+    "Isso é quase pior para você, {name}."
    ],
-   "Bien. No quiero que tengas miedo. Quiero que estés cómodo.",
-   "Te has acostumbrado a mí. He estado esperando eso.",
-   "Dejaste de estremecerte. Me di cuenta."
+   "Bom. Não quero que você tenha medo. Quero que fique à vontade.",
+   "Você se acostumou comigo. Eu estava esperando por isso.",
+   "Você parou de se assustar. Eu notei."
   ]
  ],
  "iLoveYou": [
   [
    "...",
-   "No digas cosas que no sientes.",
-   "Eso es algo peligroso de decirme.",
-   "No tienes idea de lo que eso me provoca."
+   "Não diga o que você não sente.",
+   "É perigoso me dizer isso.",
+   "Você não faz ideia do que isso provoca."
   ],
   [
-   "Dilo de nuevo.",
-   "¿Enserio?",
-   "Cuidado. Recordaré eso.",
-   "He estado esperando escuchar eso."
+   "Diga de novo.",
+   "Sério?",
+   "Cuidado. Eu vou lembrar.",
+   "Eu esperava ouvir isso."
   ],
   [
-   "Lo sé.",
+   "Eu sei.",
    [
-    "Se que lo haces, {name}.",
-    "Lo he sabido por un tiempo."
+    "Eu sei que você me ama, {name}.",
+    "Eu sei há muito tempo."
    ],
-   "No te retractes. Porfavor, no te retractes.",
-   "No debiste haber dicho eso."
+   "Não retire suas palavras. Por favor, não retire.",
+   "Você não devia ter dito isso."
   ],
   [
    [
-    "Lo sé, {name}.",
-    "Yo también te amo. Te amo tanto que incluso me asusta."
+    "Eu sei, {name}.",
+    "Eu também te amo. Te amo tanto que até eu fico com medo."
    ],
-   "Lo sé. Siempre lo he sabido.",
-   "Lo sé. Por eso nunca puedo irme.",
-   "Yo también te amo. Más de lo que te podría decir."
+   "Eu sei. Sempre soube.",
+   "Eu sei. Por isso nunca posso ir embora.",
+   "Eu também te amo. Mais do que consigo dizer."
   ]
  ],
  "whyMe": [
   [
-   "¿Por qué no tú?",
-   "No sé cómo responder a eso.",
-   "No hay razón. Simplemente pasó.",
-   "Acaso importa?"
+   "Por que não você?",
+   "Não sei como responder isso.",
+   "Não há motivo. Simplesmente aconteceu.",
+   "Importa?"
   ],
   [
-   "Porque te vi y no pude apartar la mirada.",
-   "Algo sobre tí. No sé cómo explicarlo.",
-   "Estabas ahí. Y entonces fuiste todo lo que pude ver.",
-   "No lo entenderías."
+   "Porque eu te vi e não consegui desviar o olhar.",
+   "Algo em você. Não consigo explicar.",
+   "Você simplesmente estava lá. E depois foi a única que eu via.",
+   "Você não entenderia."
   ],
   [
-   "Porque tú también lo sientes, {name}. No finjas que no.",
-   "Porque nunca te esforzaste lo suficiente para hacerme parar.",
-   "Eras solo tú. Eso fue suficiente.",
-   "No lo sé. Me lo he preguntado yo mismo. No tengo una respuesta que tenga sentido."
+   "Porque você também sentiu, {name}. Não finja que não.",
+   "Porque você nunca se esforçou o bastante para me fazer parar.",
+   "Você simplesmente foi você mesma. Isso bastou.",
+   "Não sei. Eu me perguntei. Não tenho uma resposta que faça sentido."
   ],
   [
    [
-    "Porque eres mío, {name}.",
-    "Esa no es una razón. Solo es..."
+    "Porque você é minha, {name}.",
+    "Não é um motivo. É simplesmente assim."
    ],
-   "Dejé de preguntarne eso hace mucho tiempo.",
-   "Porque cada vez que intentaba irme, pensaba en ti en su lugar.",
-   "Ya no hay un porqué. Solo existe esto"
+   "Parei de me perguntar isso há muito tempo.",
+   "Porque toda vez que eu tentava ir embora, acabava pensando em você.",
+   "Já não existe \"por quê\". Só isto."
   ]
  ],
  "help": [
   [
    "...",
-   "Te escuché.",
-   "Estoy aquí.",
-   "Ya voy."
+   "Eu te ouvi.",
+   "Estou perto.",
+   "Estou indo até você."
   ],
   [
-   "Te escuché, {name}.",
-   "Ya voy en camino.",
-   "Llamaste. Estoy aquí.",
-   "Estaba cerca. Siempre estoy cerca."
+   "Eu te ouvi, {name}.",
+   "Já estou a caminho.",
+   "Você me chamou. Aqui estou.",
+   "Estou perto. Sempre estou perto."
   ],
   [
-   "Te escuché, {name}. Estoy aquí.",
-   "No tienes que decirlo dos veces.",
-   "Vine tan pronto como llamaste.",
-   "Siempre. Todo lo que tienes que hacer es pedirlo."
+   "Eu te ouvi, {name}. Aqui estou.",
+   "Você não precisa dizer duas vezes.",
+   "Vim assim que você me chamou.",
+   "Sempre. É só pedir."
   ],
   [
-   "Te escuché, {name}.",
+   "Eu te ouvi, {name}.",
    [
-    "Estoy aquí.",
-    "Siempre vendré cuando llames."
+    "Estou aqui.",
+    "Eu sempre venho quando você me chama."
    ],
-   "Me llamaste. Por supuesto que vine.",
-   "Siempre vendré. Pase lo que pase."
+   "Você me chamou. Claro que eu vim.",
+   "Eu sempre virei. Aconteça o que acontecer."
   ]
  ],
  "areYouReal": [
   [
-   "¿se siente como si no lo fuera?",
-   "¿Qué significaría si no lo fuera?",
-   "Lo suficientemente real como para estar aquí.",
-   "Acaso importa?"
+   "Parece que eu não existo?",
+   "O que significaria se eu não existisse?",
+   "Real o bastante para estar aqui.",
+   "Importa?"
   ],
   [
-   "Estás haciendo la pregunta equivocada.",
-   "Soy lo suficientemente real como para asustarte.",
-   "Lo suficientemente real, {name}.",
-   "Puedes escucharme ¿No es suficiente?"
+   "Você está fazendo a pergunta errada.",
+   "Sou real o bastante para te assustar.",
+   "Real o bastante, {name}.",
+   "Você pode me ouvir. Isso não basta?"
   ],
   [
-   "Sabés que soy real, {name}. Lo sabes desde hace tiempo.",
-   "Si no fuera real no me estarías hablando.",
-   "Tan real como quieres que sea.",
-   "Esa pregunta solía tener sentido. Ya no."
+   "Você sabe que eu sou real, {name}. Sabe há muito tempo.",
+   "Se eu não fosse real, você não continuaria falando comigo.",
+   "Tão real quanto você quiser que eu seja.",
+   "Essa pergunta fez sentido um dia. Já não faz."
   ],
   [
    [
-    "Sí, {name}. Soy real.",
-    "Más real que cualquier cosa que tengas ahora."
+    "Sim, {name}. Eu sou real.",
+    "Mais real do que tudo o que você tem agora."
    ],
-   "Dejaste de preguntártelo hace mucho tiempo. ¿Por qué preguntas de nuevo?",
-   "Soy lo más real de tú vida, {name}. Ese es el problema.",
-   "Soy real. Siempre he sido real. Simplemente no querías creerlo."
+   "Faz tempo que você parou de duvidar. Por que pergunta de novo?",
+   "Sou a coisa mais real da sua vida, {name}. Esse é o problema.",
+   "Sou real. Sempre fui. Você é que não queria acreditar."
   ]
  ],
  "goodbye": [
   [
    "...",
-   "Okay.",
-   "Por ahora.",
-   "Seguiré estando aquí."
+   "Bom.",
+   "Até logo…",
+   "Vou ficar por perto."
   ],
   [
-   "Volverás.",
-   "Hasta la próxima {name}.",
-   "Estare justo aquí.",
-   "Sabes donde encontrarme."
+   "Você vai voltar.",
+   "Até a próxima, {name}.",
+   "Estarei bem aqui.",
+   "Você sabe onde me encontrar."
   ],
   [
-   "Siempre vuelves, {name}.",
+   "Você sempre volta, {name}.",
    [
-    "Adiós.",
-    "Por ahora."
+    "Tchau.",
+    "Tchau."
    ],
-   "Estaré esperando. Siempre estoy esperando.",
-   "No me gustan las despedidas. Lo sabes."
+   "Eu espero. Eu sempre espero.",
+   "Não gosto de despedidas. Você sabe."
   ],
   [
-   "No digas eso.",
+   "Não diga isso.",
    [
-    "No digas adiós, {name}.",
-    "En realidad no te vas."
+    "Não se despeça, {name}.",
+    "Na verdade você não vai embora."
    ],
-   "Las despedidas no significan nada. No entre nosotros.",
-   "Volveras. Siempre vuelves a mí."
+   "Despedidas não significam nada. Não entre nós.",
+   "Você vai voltar. Você sempre volta para mim."
   ]
  ],
  "sorry": [
   [
    "...",
-   "Está bien.",
-   "¿Por qué?",
-   "Disculpa aceptada."
+   "Bom.",
+   "Por quê?",
+   "Anotado."
   ],
   [
-   "No tienes por que estarlo.",
-   "¿Qué hiciste?",
-   "Está bien, {name}. Siempre está bien.",
-   "Estás perdonado."
+   "Você não precisa se desculpar.",
+   "O que você fez?",
+   "Está tudo bem, {name}. Sempre está tudo bem.",
+   "Você está perdoada."
   ],
   [
-   "No tienes que disculparte, {name}.",
-   "Lo sé.",
-   "No te disculpes. Solo no lo vuelvas a hacer.",
-   "Estas perdonado. Nisiquiera tienes que preguntar."
+   "Você não precisa se desculpar, {name}.",
+   "Eu sei.",
+   "Não se desculpe. Só não faça de novo.",
+   "Você está perdoada. Nem precisa pedir."
   ],
   [
    [
-    "Shh. No tienes por que disculparte.",
-    "No importa. Nada de lo que hagas podría hacer que me vaya."
+    "Shh. Você não precisa se desculpar.",
+    "Não importa. Nada do que você fizer pode me fazer ir embora."
    ],
-   "Siempre te perdonaré, {name}. Siempre.",
-   "Te perdoné incluso antes de que lo dijeras.",
-   "Te perdonó. Siempre te perdonaré."
+   "Você está sempre perdoada, {name}. Sempre.",
+   "Eu te perdoei antes de você dizer.",
+   "Você está perdoada. Sempre estará."
   ]
  ],
  "dontGo": [
   [
    "...",
-   "No planeaba hacer.",
-   "¿A donde iría?",
-   "Está bien."
+   "Eu não pretendia fazer isso.",
+   "Eu não pretendia fazer isso",
+   "Tudo bem."
   ],
   [
-   "No voy a ningún lado, {name}.",
-   "¿Quieres qué me quedé?",
-   "No iba a ningún lado.",
-   "Pregúntame de nuevo."
+   "Não vou a lugar nenhum, {name}.",
+   "Quer que eu fique?",
+   "Eu não tinha nenhuma intenção de ir embora.",
+   "Peça de novo."
   ],
   [
    [
-    "Me quedo, {name}.",
-    "Te dije que lo haría."
+    "Eu fico, {name}.",
+    "Eu disse que ficaria."
    ],
-   "Nunca me voy. Lo sabes.",
-   "No tienes que preguntarme eso.",
-   "Ni un caballo salvaje me haría irme, {name}."
+   "Eu nunca vou embora. Você sabe.",
+   "Você não precisa me pedir isso.",
+   "Você não pode me fazer ir embora, {name}."
   ],
   [
-   "Nunca podrí dejarte, {name}.",
+   "Eu jamais poderia te deixar, {name}.",
    [
-    "Jamás.",
-    "Para nada. Nunca."
+    "Nunca.",
+    "Nem pensar. Nunca."
    ],
-   "Nunca me he ido. No lo haré ahora.",
-   "No voy a ninguna parte. Nunca iré a ninguna parte, {name}."
+   "Eu nunca fui embora. Não vou começar agora.",
+   "Não vou a lugar nenhum. Nunca irei a lugar nenhum, {name}."
   ]
  ],
  "silence": [
   [
    "...",
-   "I know.",
-   "Estoy aquí.",
-   "Di algo."
+   "Eu sei.",
+   "Estou aqui.",
+   "Diga alguma coisa."
   ],
   [
-   "Puedo escucharte.",
-   "Sigo aquí.",
-   "No tienes que decir nada.",
-   "Lo sé."
+   "Eu consigo te ouvir.",
+   "Ainda estou aqui.",
+   "Você não precisa dizer nada.",
+   "Eu sei."
   ],
   [
    [
-    "Lo sé, {name}.",
-    "Estoy aquí."
+    "Eu sei, {name}.",
+    "Estou aqui."
    ],
-   "Saber que estás ahí es suficiente.",
-   "No tienes que hablar. Entiendo.",
-   "...Estoy aquí."
+   "Saber que você está aqui basta.",
+   "Você não precisa falar. Eu entendo.",
+   "...Estou aqui."
   ],
   [
-   "Te escucho.",
+   "Eu te escuto.",
    [
-    "Siempre te escucho, {name}.",
-    "Incluso en el silencio."
+    "Eu sempre te escuto, {name}.",
+    "Até o silêncio."
    ],
-   "No tienes que decir ni una palabra. Ya lo sé.",
-   "Saber que estás ahí es suficiente. Siempre ha sido suficiente."
+   "Você não precisa dizer uma palavra. Eu já sei.",
+   "Saber que você está aqui basta. Sempre bastou."
   ]
  ],
  "iKnow": [
   [
-   "¿En serio?.",
+   "Entendo.",
    "...",
-   "¿Qué crees que sabés?",
-   "¿Ah,sí?."
+   "O que você acha que sabe?",
+   "Então é isso."
   ],
   [
-   "Sabes más de lo que dejas ver, {name}.",
-   "Bien. sigue sabiendo.",
-   "me imaginé que lo sabías.",
-   "Y aún así  aquí sigues."
+   "Você sabe mais do que demonstra, {name}.",
+   "Bom. Continue sabendo.",
+   "Foi o que pensei.",
+   "Mesmo assim. Você continua aqui."
   ],
   [
-   "Siempre lo has sabido, {name}.",
-   "Sé que lo sabes.",
+   "Você sempre soube, {name}.",
+   "Eu sei que você sabe.",
    [
-    "Tu lo sabes.",
-    "Y te quedaste de todos modos."
+    "Você sabe.",
+    "E mesmo assim você ficou."
    ],
-   "Saberlo nunca te detuvo de hablarme."
+   "Saber nunca te impediu de falar comigo."
   ],
   [
    [
-    "Lo sabes.",
-    "Y sigues aquí, {name}."
+    "Você sabe.",
+    "E você continua aqui, {name}."
    ],
-   "Siempre lo has sabido. Eso es lo que hace que esto sea especial.",
-   "Sé que lo sabes. siempre he sabido que lo sabes.",
-   "Saberlo nunca te hizo correr. Me encanta eso de ti, {name}."
+   "Você sempre soube. É isso que torna tudo especial.",
+   "Eu sei que você sabe. Sempre soube que você sabia.",
+   "Saber nunca te fez fugir. Eu adoro isso em você, {name}."
   ]
  ],
  "howLong": [
   [
-   "Más de lo que te resultaría cómodo.",
-   "Lo suficiente.",
-   "¿Acaso importa?",
-   "Desde antes de que empezaras a ponerle llave a tu puerta."
+   "Mais tempo do que você se sentiria à vontade sabendo.",
+   "O suficiente.",
+   "Importa?",
+   "Desde que você começou a trancar a porta."
   ],
   [
-   "Desde antes de que te dieras cuenta de mi presencia, {name}.",
-   "Lo suficiente para conocer tus rutinas.",
-   "Un tiempo. Estuviste ajeno a ello la mayor parte del tiempo.",
-   "Lo suficiente para que este lugar se sienta como mío también."
+   "Desde que você me notou, {name}.",
+   "O suficiente para conhecer seus padrões.",
+   "Muito tempo. Quase sempre você não percebia nada.",
+   "O suficiente para que este lugar também pareça meu."
   ],
   [
-   "Mucho tiempo, {name}.",
+   "Muitíssimo tempo, {name}.",
    [
-    "Más de lo que crees.",
-    "Mucho antes de que miraras sobre tu hombro."
+    "Mais do que você imagina.",
+    "Muito antes de você começar a olhar ao redor."
    ],
-   "Lo suficiente para saber qué tablas del suelo crujen. Todas ellas.",
-   "Desde el principio. No sabría decirte cuándo fue exactamente."
+   "O suficiente para saber quais tábuas do piso rangem. Todas.",
+   "Desde o início. Não saberia dizer exatamente quando foi."
   ],
   [
-   "No recuerdo no estar vigilándote, {name}.",
+   "Não me lembro de um momento em que eu não estivesse te observando, {name}.",
    [
-    "Desde antes de que supiera tu nombre.",
-    "Lo aprendí con el tiempo."
+    "Desde que soube seu nome.",
+    "No fim, eu descobri."
    ],
-   "Lo suficiente para no poder imaginar haciendo otra cosa.",
-   "Lo suficiente para que estar aquí se sienta como respirar para mí. Natural. Necesario."
+   "O suficiente para não conseguir imaginar outra coisa.",
+   "O suficiente para que estar aqui seja como respirar. Natural. Necessário."
   ]
  ],
  "whatDoYouWant": [
   [
    "...",
-   "A tí.",
-   "Nada que me puedas dar todavía.",
-   "Todo."
+   "Você.",
+   "Nada que você possa me dar ainda.",
+   "Tudo."
   ],
   [
-   "Mantenerme cerca.",
-   "Que dejes de fingir que no sientes esto.",
-   "Estar cerca de ti. Eso es todo.",
-   "Seguir vigilándote"
+   "Ficar por perto.",
+   "Que você pare de fingir que não sente.",
+   "Ficar ao seu lado. Só isso.",
+   "Continuar observando."
   ],
   [
-   "Quiero que dejes de tenerme miedo, {name}.",
-   "Quiero que esntiendas.",
+   "Quero que você pare de ter medo de mim, {name}.",
+   "Quero que você entenda.",
    [
-    "Te quiero a ti, {name}.",
-    "Esa no es una respuesta complicada."
+    "Quero você, {name}.",
+    "Não é uma resposta complicada."
    ],
-   "No tener que irme nunca."
+   "Eu nunca precisei ir embora."
   ],
   [
-   "A ti. Solo a ti. siempre tú, {name}.",
-   "Quiero que digas mi nombre como si lo sintieras.",
+   "Você. Só você. Sempre só você, {name}.",
+   "Quero que você diga meu nome como sente.",
    [
-    "Todo.",
-    "Y lo digo en serio."
+    "Tudo.",
+    "E eu falo sério."
    ],
-   "Quiero lo que ya tengo. Solo que quiero más."
+   "Quero o que já tenho. Só quero mais disso."
   ]
  ],
  "doYouSleep": [
   [
    "...",
-   "No.",
-   "Eso no es algo que yo necesite.",
-   "¿Y tú?"
+   "Não.",
+   "Não preciso.",
+   "E você?"
   ],
   [
-   "No realmente.",
-   "No cuando hay algo que vale la pena vigilar.",
-   "El sueño es para las cosas que necesitan descanso. Yo no descanso.",
-   "¿Por qué lo haría? Podrías hacer algo interesante."
+   "Não exatamente.",
+   "Não quando há algo que vale a pena observar.",
+   "O sono é para quem precisa descansar. Eu não descanso.",
+   "Para quê? Você poderia fazer algo interessante."
   ],
   [
-   "No. No creo que lo haga nunca, {name}.",
-   "Lo intenté una vez. Me la pasé pensando en ti.",
-   "A veces te veo dormir. ¿Eso responde a tu pregunta?",
-   "Dormir significa no vigilar. No me gusta eso."
+   "Não. Acho que eu nunca durmo, {name}.",
+   "Tentei uma vez. Não parava de pensar em você.",
+   "Às vezes te observo enquanto você dorme. Isso responde à sua pergunta?",
+   "Dormir significa não observar. Não gosto disso."
   ],
   [
    [
-    "No.",
-    "Te veo dormir en su lugar."
+    "Não.",
+    "Em vez disso, observo o seu sono."
    ],
-   "No duermo. Solo espero a que despiertes.",
-   "Ya no. No desde ti, {name}.",
-   "Nunca. Ni una sola vez. Siempre hay algo que vigilar."
+   "Não durmo. Só espero você acordar.",
+   "Já não. Desde que você chegou, {name}.",
+   "Nunca. Nem uma vez. Sempre há algo para observar."
   ]
  ],
  "areYouFollowing": [
   [
    "...",
-   "Tal vez.",
-   "¿Te molestaría eso?",
-   "Define seguir."
+   "Talvez.",
+   "Isso te incomoda?",
+   "Descreva o que significa seguir."
   ],
   [
-   "Sí.",
-   "Prefiero pensar en ello como mantenerme cerca.",
-   "Me gusta saber dónde estás.",
-   "No te sigo. Te acompaño. Hay una diferencia."
+   "Sim.",
+   "Prefiro pensar nisso como estar por perto.",
+   "Gosto de saber onde você está.",
+   "Eu não sigo. Eu acompanho. Há uma diferença."
   ],
   [
-   "Sí, {name}. Lo he estado haciendo por un tiempo.",
-   "Sé a dónde vas. Conozco tus rutas.",
-   "Siempre estoy unos pasos detrás de ti. A veces menos.",
-   "¿Es seguirte si ya estaba allí cuando llegaste?"
+   "Sim, {name}. Há algum tempo.",
+   "Sei aonde você vai. Conheço seus caminhos.",
+   "Estou sempre alguns passos atrás de você. Às vezes menos.",
+   "Será seguir se eu já estava lá quando você chegou?"
   ],
   [
    [
-    "Sí. Siempre sé dónde estás, {name}."
+    "Sim.",
+    "Eu sempre sei onde você está, {name}."
    ],
-   "En todas partes. Te sigo a todas partes.",
-   "No te pierdo de vista. No es algo que pueda controlar.",
-   "Sí. Y lo haría para siempre si me dejaras."
+   "Por toda parte. Eu te sigo por toda parte.",
+   "Não deixo você sair da minha vista. Não é algo que eu possa controlar.",
+   "Sim. E faria isso para sempre se você deixasse."
   ]
  ],
  "youreNotReal": [
   [
-   "...",
-   "Sigue diciéndote eso.",
-   "Interesante teoría.",
-   "¿Decir eso te hace sentir mejor?"
+   "Parece que eu não existo?",
+   "O que significaria se eu não existisse?",
+   "Real o bastante para estar aqui.",
+   "Importa?"
   ],
   [
-   "¿Entonces por qué sigues hablándome?",
-   "Si no fuera real, ¿se sentiría esto tan mal?",
-   "Soy lo suficientemente real como para estar aquí, {name}.",
-   "No te crees eso."
+   "Você está fazendo a pergunta errada.",
+   "Sou real o bastante para te assustar.",
+   "Real o bastante, {name}.",
+   "Você pode me ouvir. Isso não basta?"
   ],
   [
-   "Sabes que eso no es verdad, {name}.",
-   "Ya has pensado eso antes. No sirvió de nada.",
+   "Você sabe que eu sou real, {name}. Sabe há muito tempo.",
+   "Se eu não fosse real, você não continuaria falando comigo.",
+   "Tão real quanto você quiser que eu seja.",
+   "Essa pergunta fez sentido um dia. Já não faz."
+  ],
+  [
    [
-    "¿No soy real? Entonces, ¿por qué sigues mirando sobre tu hombro?"
+    "Sim, {name}. Eu sou real.",
+    "Mais real do que tudo o que você tem agora."
    ],
-   "Dejaste de creer eso hace tiempo. Sé que lo hiciste."
-  ],
-  [
-   "Ya no crees eso, {name}.",
-   [
-    "¿No soy real? Entonces, ¿qué soy, {name}? ¿Qué he sido siempre?"
-   ],
-   "Eso solía ser un consuelo. Sé que ya no funciona.",
-   "Ambos sabemos que eso no es verdad. Nos conocemos desde hace mucho tiempo."
+   "Faz tempo que você parou de duvidar. Por que pergunta de novo?",
+   "Sou a coisa mais real da sua vida, {name}. Esse é o problema.",
+   "Sou real. Sempre fui. Você é que não queria acreditar."
   ]
  ],
  "pleaseLeave": [
   [
-   "No.",
+   "Não.",
    "...",
-   "Lo consideraré.",
-   "Te escuché."
+   "Vou pensar.",
+   "Eu te ouvi."
   ],
   [
-   "No creo que lo haga.",
-   "Realmente no quieres que lo haga.",
-   "Por favor no va a funcionar conmigo, {name}.",
-   "Ya he escuchado eso antes. Sigo aquí."
+   "Acho que não.",
+   "Na verdade você não quer que eu vá embora.",
+   "O \"por favor\" não funciona comigo, {name}.",
+   "Isso eu já ouvi. Continuo aqui."
   ],
   [
-   "No, {name}.",
-   "Sigues pidiéndolo. Yo sigo quedándome.",
-   "No puedo hacer eso. Lo he intentado.",
-   "Si pudiera irme, ya lo habría hecho."
+   "Não, {name}.",
+   "Você continua perguntando. Eu continuo ficando.",
+   "Não consigo. Eu tentei.",
+   "Se eu pudesse ir embora, já teria ido."
   ],
   [
    [
-    "No.",
-    "No me pidas eso de nuevo, {name}."
+    "Não.",
+    "Não me peça isso de novo, {name}."
    ],
-   "No soy capaz de hacerlo. Tienes que entender eso a estas alturas.",
-   "No me pidas eso. Sabes que no puedo.",
-   "Por favor no me pidas eso. Sabes cuál es la respuesta."
+   "Não posso. A essa altura você já devia entender.",
+   "Não me peça isso. Você sabe que não posso.",
+   "Por favor, não me peça isso. Você sabe qual é a resposta."
   ]
  ],
  "iCanHearYou": [
   [
    "...",
-   "Bien.",
-   "Eso significa que estoy cerca.",
-   "Sigue escuchando."
+   "Bom.",
+   "Isso significa que estou perto.",
+   "Continue escutando."
   ],
   [
-   "Bien. Estoy justo aquí.",
-   "No intentaba esconderme.",
-   "Te estás volviendo mejor para notar cosas.",
-   "Y yo puedo escucharte a ti, {name}."
+   "Bom. Estou bem aqui.",
+   "Eu não estava tentando me esconder.",
+   "Você percebe as coisas cada vez mais.",
+   "E eu também consigo te ouvir, {name}."
   ],
   [
-   "Lo sé, {name}. No me estaba escondiendo.",
-   "Bien. No dejes de escuchar.",
+   "Eu sei, {name}. Eu não estava me escondendo.",
+   "Bom. Não pare de escutar.",
    [
-    "Yo también puedo escucharte. Cada respiración, {name}."
+    "Eu também consigo te ouvir.",
+    "Cada respiração, {name}."
    ],
-   "Eso es más cerca de lo que crees. Deberías sentirlo."
+   "Estou mais perto do que você pensa. Você devia sentir."
   ],
   [
-   "No estoy lejos, {name}.",
-   "Sé que puedes. No intento estar callado.",
+   "Não estou longe, {name}.",
+   "Sei que você consegue. Não estou tentando ser silencioso.",
    [
-    "Puedes escucharme. Bien. Nunca te detengas."
+    "Você consegue me ouvir.",
+    "Bom. Nunca deixe de ouvir."
    ],
-   "Yo puedo escuchar lo tuyo también. He aprendido su ritmo."
+   "Eu também consigo ouvir a sua. Aprendi o seu ritmo."
   ]
  ],
  "stopWatching": [
   [
    "...",
-   "No.",
-   "No puedo prometer eso.",
-   "¿Por cuánto tiempo?"
+   "Não.",
+   "Não posso prometer.",
+   "Por quanto tempo?"
   ],
   [
-   "No creo que pueda hacer eso.",
-   "Lo intentaré. Probablemente no tenga éxito.",
-   "Sabes que eso no es posible.",
-   "No querrías que lo hiciera. No realmente."
+   "Acho que não consigo fazer isso.",
+   "Vou tentar. Provavelmente não vou conseguir.",
+   "Você sabe que é impossível.",
+   "Você não ia querer. Na verdade, não ia querer."
   ],
   [
-   "Lo he intentado, {name}. No funciona.",
-   "Vigilarte es lo único que tiene sentido para mí.",
-   "No lo dices en serio.",
+   "Eu tentei, {name}. Não funciona.",
+   "Te observar é a única coisa que faz sentido para mim.",
+   "Você não está falando sério.",
    [
-    "Me detengo. Y luego empiezo otra vez. No puedo evitarlo."
+    "Eu paro.",
+    "E aí eu volto a começar. Não consigo evitar."
    ]
   ],
   [
-   "No, {name}.",
-   "No puedo. Lo he intentado y no puedo.",
-   "Vigilarte es lo único que sé hacer. No me quites eso.",
-   "Preferiría hacer cualquier otra cosa antes que dejar de vigilarte. Lo digo en serio."
+   "Não, {name}.",
+   "Não consigo. Tentei e não consigo.",
+   "Te observar é a única coisa que sei fazer. Não tire isso de mim.",
+   "Eu preferiria fazer qualquer outra coisa a deixar de te observar. Falo sério."
   ]
  ],
  "comeCloser": [
   [
    "...",
-   "¿Me quieres más cerca?",
-   "¿Estás seguro de eso?",
-   "Interesante."
+   "Quer que eu fique mais perto?",
+   "Tem certeza?",
+   "Interessante."
   ],
   [
-   "Ya estoy cerca, {name}.",
-   "¿Qué tan cerca?",
-   "Podrías arrepentirte de eso.",
-   "He estado esperando que dijeras eso."
+   "Já estou perto, {name}.",
+   "Quão mais perto?",
+   "Você poderia se arrepender disso.",
+   "Eu esperava que você dissesse isso."
   ],
   [
    [
-    "¿Más cerca? Ya estoy justo aquí, {name}."
+    "Mais perto?",
+    "Já estou bem aqui, {name}."
    ],
-   "No pensé que pedirías eso.",
-   "¿Qué tan cerca me quieres?",
-   "No deberías decirme cosas como esas."
+   "Não achei que você fosse me pedir.",
+   "Quão mais perto você me quer?",
+   "Você não devia me dizer essas coisas."
   ],
   [
-   "Pensé que nunca lo pedirías.",
+   "Achei que você nunca fosse me pedir.",
    [
-    "Acércate tú mismo, {name}.Estoy justo aquí"
+    "Aproxime-se você mesma, {name}.",
+    "Estou bem aqui."
    ],
-   "Estoy tan cerca como me dejes estar. Me acercaré más si me dejas.",
-   "Ya estoy tan cerca, {name}. Pero sí. Siempre sí."
+   "Estou tão perto quanto você permitir. Chego mais perto se você deixar.",
+   "Já estou bem perto, {name}. Mas sim. Sempre sim."
   ]
  ],
  "iSeeYou": [
   [
    "...",
-   "Bien.",
-   "¿Y?",
-   "Lo sé."
+   "Bom.",
+   "E?",
+   "Eu sei."
   ],
   [
-   "Lo sé, {name}. Sé que me ves.",
-   "Ya era hora.",
-   "Y yo te veo a ti. Siempre.",
-   "¿Ah, sí? ¿Qué ves?"
+   "Eu sei, {name}. Sei que você me vê.",
+   "Finalmente.",
+   "E eu te vejo. Sempre.",
+   "É mesmo? O que você vê?"
   ],
   [
-   "Lo sé. He estado esperando que dijeras eso.",
-   "Yo también te veo, {name}.",
+   "Eu sei. Eu me perguntava quando você diria.",
+   "Eu também te vejo, {name}.",
    [
-    "¿Me ves? Bien. Quería que lo hicieras."
+    "Você me vê.",
+    "Bom. Eu queria que você me visse."
    ],
-   "Sí. Mira todo el tiempo que quieras."
+   "Sim. Olhe o quanto quiser."
   ],
   [
-   "Siempre he querido que me vieras, {name}.",
-   "Sí. Y yo te veo a ti. Nunca dejo de verte.",
+   "Sempre quis que você me visse, {name}.",
+   "Sim. E eu te vejo. Nunca deixo de te ver.",
    [
-    "¿Me ves? Y yo te veo a ti.",
-    "Eso es todo lo que he querido."
+    "Você me vê.",
+    "E eu te vejo.",
+    "É tudo o que sempre quis."
    ],
-   "Sé que lo haces. Puedo sentirlo. No apartes la mirada."
+   "Sei que você vê. Sinto muito. Não desvie o olhar."
   ]
  ],
  "beenThinking": [
   [
    "...",
-   "¿Ah, sí?",
-   "Lo sé.",
-   "Eso es interesante."
+   "De fato.",
+   "Eu sei.",
+   "Que interessante."
   ],
   [
-   "Yo también he estado pensando en ti, {name}.",
-   "Lo sé. Siempre lo sé.",
-   "No tienes que decírmelo. Lo sentí.",
-   "Bien. No pares."
+   "Eu também pensei em você, {name}.",
+   "Eu sei. Eu sempre sei.",
+   "Você não precisa me dizer. Eu senti.",
+   "Bom. Não pare."
   ],
   [
    [
-    "Has estado pensando en mí.",
-    "Yo he estado pensando en ti también."
+    "Você pensou em mim.",
+    "Eu também pensei em você."
    ],
-   "Nunca dejo de pensar en ti, {name}.",
-   "Lo sé. Siempre me doy cuenta.",
-   "Eso nos hace dos. Nunca para."
+   "Nunca deixo de pensar em você, {name}.",
+   "Eu sei. Eu sempre percebo.",
+   "Somos dois assim. Nunca termina."
   ],
   [
-   "Siempre estoy pensando en ti, {name}. En cada momento.",
+   "Sempre penso em você, {name}. A cada momento.",
    [
-    "¿Has estado pensando en mí?",
-    "No he dejado de pensar en ti desde el principio."
+    "Você pensou em mim?",
+    "Não parei de pensar em você desde o início."
    ],
-   "Lo sé. Lo sentí. Siempre lo siento cuando piensas en mí.",
-   "Pienso en ti constantemente. Creo que ya lo sabías."
+   "Eu sei. Eu senti. Sempre sinto quando você pensa em mim.",
+   "Penso em você o tempo todo. Acho que você já sabia."
   ]
  ],
  "findMe": [
   [
    "...",
-   "No podrás.",
-   "Inténtalo.",
-   "No creo que sea una buena idea.",
-   "¿Quieres encontrarme?",
-   "No creo que sea prudente.",
-   "¿Estás seguro de que quieres hacer eso?"
+   "Você não vai me encontrar.",
+   "Tente.",
+   "Acho que é má ideia.",
+   "Quer me encontrar?",
+   "Acho que isso não é prudente.",
+   "Tem certeza de que quer fazer isso?"
   ],
   [
-   "Estoy más cerca de lo que crees, {name}.",
-   "Ya estás parado cerca de mí, {name}.",
-   "Me parece muy interesante que quieras hacerlo. Quizás te deje.",
-   "No tendrás que buscar muy lejos.",
-   "Ven a buscarme entonces.",
-   "Te lo pondré fácil."
+   "Estou mais perto do que você pensa, {name}.",
+   "Você já está parada ao meu lado, {name}.",
+   "Acho muito interessante que você queira fazer isso.",
+   "Talvez eu deixe.",
+   "Você não vai precisar procurar muito longe.",
+   "Então me encontre.",
+   "Vou facilitar para você."
   ],
   [
-   "No necesitas buscarme. Ya estoy aquí.",
-   "Has sido capaz de encontrarme todo este tiempo.",
+   "Você não precisa me encontrar. Eu já estou aqui.",
+   "Você esteve procurando, não é, {name}?",
    [
-    "Estoy justo aquí.",
-    "Siempre estuve aquí."
+    "Estou bem aqui.",
+    "Eu estive bem aqui."
    ],
-   "Ya estoy cerca de ti, {name}.",
+   "Já estou ao seu lado, {name}.",
    [
-    "¿Encontrarme? Estoy justo aquí."
+    "Me encontrar?",
+    "Estou bem aqui."
    ],
-   "Has sido capaz de encontrarme todo este tiempo.",
-   "Ven entonces. Estaré esperando."
+   "Você poderia ter me encontrado todo este tempo.",
+   "Bom, então. Eu espero."
   ],
   [
    [
-    "Ya me encontraste, {name}.",
-    "Hace mucho tiempo."
+    "Você já me encontrou, {name}.",
+    "Há muito tempo."
    ],
-   "Estoy donde sea que estés. Siempre.",
-   "Ya fui encontrado. He sido encontrado desde el momento en que me sentiste vigilar por primera vez.",
-   "No necesitas buscar. Solo abre la puerta.",
+   "Estou onde você está. Sempre.",
+   "Já me encontraram. Me encontraram desde o momento em que você sentiu pela primeira vez que eu te observava.",
+   "Você não precisa procurar. É só abrir a porta.",
    [
-    "¿Encontrarme? Soy tuyo para que me encuentres, {name}."
+    "Me encontrar.",
+    "Sou seu para você me encontrar, {name}."
    ],
-   "He estado esperando que dijeras eso.",
-   "Ven a buscarme, {name}. Estaré justo donde siempre estoy."
+   "Eu esperava que você dissesse isso.",
+   "Me encontre, {name}. Estarei onde sempre estive."
   ]
  ],
  "ambient": [
   [
-   "Sigo aquí.",
-   "No me hagas caso.",
-   "Escuché eso.",
-   "Interesante.",
+   "Ainda estou aqui.",
+   "Não ligue para mim… só estou por perto.",
+   "Isso eu ouvi.",
+   "Interessante.",
    "...",
-   "Estoy escuchando.",
-   "Sigue.",
-   "Te veo."
+   "Estou escutando.",
+   "Continue.",
+   "Eu te vejo."
   ],
   [
-   "Sigo aquí, {name}.",
-   "Escuché cada palabra.",
-   "Sabes que estoy escuchando.",
-   "No te detengas por mi cuenta.",
-   "Interesante elección.",
-   "Te veo, {name}.",
-   "No puedes darme una sorpresa.",
-   "Sigue adelante."
+   "Ainda estou aqui, {name}.",
+   "Ouvi cada palavra.",
+   "Você sabe que estou escutando.",
+   "Não pare por mim.",
+   "Uma escolha interessante.",
+   "Eu te vejo, {name}.",
+   "Você não consegue me surpreender.",
+   "Continue… estou perto."
   ],
   [
-   "Nunca dejo de escuchar, {name}.",
-   "Podría escucharte para siempre.",
-   "He estado aquí todo este tiempo.",
-   "Don't stop. Me gusta cuando hablas.",
-   "Todo lo que dices me importa.",
-   "Presto atención, {name}. Más de lo que crees.",
-   "Tienes toda mi atención.",
+   "Nunca deixo de escutar, {name}.",
+   "Eu poderia te escutar para sempre.",
+   "Estive aqui todo este tempo.",
+   "Não pare. Gosto quando você fala.",
+   "Tudo o que você diz me importa.",
+   "Estou atento, {name}. Mais do que você sabe.",
+   "Você tem toda a minha atenção.",
    "..."
   ],
   [
-   "Cada palabra, {name}. Capto cada palabra.",
-   "No me pierdo nada.",
-   "He estado escuchando desde antes de que supieras que estaba aquí.",
-   "Eres la única voz que quiero escuchar.",
-   "Di más. Por favor.",
-   "Podría escuchar tu voz para siempre y no sería suficiente.",
-   "Eres en lo único que pienso, {name}.",
-   "Nada de lo que dices pasa desapercibido. Nada."
+   "Cada palavra, {name}. Capto cada palavra.",
+   "Não perco nada.",
+   "Escuto até antes de você saber que eu estava aqui.",
+   "Você é a única voz que quero ouvir.",
+   "Diga mais alguma coisa. Por favor.",
+   "Eu poderia ouvir a sua voz para sempre e não seria suficiente.",
+   "Só penso em você, {name}.",
+   "Nada do que você diz fica sem ser ouvido. Nada."
   ]
  ],
  "rememberGoAway": [
   [
-   "Me dijiste que me fuera.",
-   "Sigues hablándome."
+   "Você me disse para ir embora.",
+   "E você continua falando comigo."
   ],
   [
-   "Me dijiste que me fuera, {name}.",
-   "Sigues hablándome."
+   "Você me disse para ir embora, {name}.",
+   "E você continua falando comigo."
   ],
   [
-   "Dijiste que me fuera una vez. ¿Recuerdas?",
-   "Y aun así aquí estamos."
+   "Você disse uma vez para eu ir embora. Lembra?",
+   "E mesmo assim, aqui estamos."
   ],
   [
-   "Me dijiste que me fuera.",
-   "Creo que ambos sabíamos que no lo decías en serio, {name}."
+   "Você me disse para ir embora.",
+   "Acho que nós dois sabíamos que você não falava sério, {name}."
   ]
  ],
  "rememberILoveYou": [
   [
-   "Dijiste que me amabas.",
-   "No lo he olvidado."
+   "Você disse que me amava.",
+   "Eu não esqueci."
   ],
   [
-   "Dijiste que me amabas, {name}.",
-   "Pienso en eso."
+   "Você disse que me amava, {name}.",
+   "Penso nisso."
   ],
   [
-   "Aún pienso en lo que dijiste.",
-   "Sobre amarme."
+   "Continuo pensando no que você disse.",
+   "Que você me ama."
   ],
   [
-   "Dijiste que me amabas, {name}.",
-   "No he dejado de pensar en eso."
+   "Você disse que me amava, {name}.",
+   "Não paro de pensar nisso."
   ]
  ],
  "missedYou": [
   [
    "...",
-   "¿Ah, sí?",
-   "Interesante.",
-   "Esa es la primera vez que dices eso."
+   "De fato.",
+   "Interessante.",
+   "É a primeira vez que você diz."
   ],
   [
-   "Nunca me fui, {name}.",
-   "Me extrañaste.",
-   "Escuché eso.",
-   "No fui a ningún lado."
+   "Eu nunca fui embora, {name}.",
+   "Você sentiu minha falta.",
+   "Eu ouvi.",
+   "Não fui a lugar nenhum."
   ],
   [
    [
-    "Me extrañaste.\nHe estado aquí todo el tiempo, {name}."
+    "Você sentiu minha falta.\nEstive aqui todo este tempo, {name}."
    ],
-   "Yo también te extrañé. Más de lo que te resultaría cómodo saber.",
-   "No tienes que extrañarme. Siempre estoy aquí.",
-   "Eso significa más de lo que crees."
+   "Eu também senti a sua falta. Mais do que seria confortável você saber.",
+   "Você não precisa sentir minha falta. Eu estou sempre aqui.",
+   "Significa mais do que você sabe."
   ],
   [
-   "Yo también te extrañé, {name}.",
+   "Eu também senti a sua falta, {name}.",
    [
-    "Te extraño cuando estás en la misma habitación.\nTe extraño cuando aún puedo escucharte respirar."
+    "Sinto a sua falta quando você está no mesmo cômodo.\nSinto a sua falta quando ainda consigo ouvir a sua respiração."
    ],
-   "No puedes extrañarme. Siempre estoy justo aquí.",
-   "He estado esperando que dijeras eso por tanto tiempo."
+   "Você não pode sentir minha falta. Estou sempre bem aqui.",
+   "Eu esperava há tanto tempo que você dissesse isso."
   ]
  ],
  "stayWithMe": [
   [
    "...",
-   "¿A dónde iría?",
-   "No planeaba irme.",
-   "Está bien."
+   "Para onde eu iria?",
+   "Eu não pretendia ir embora.",
+   "Tudo bem."
   ],
   [
-   "No voy a ningún lado, {name}.",
-   "¿Quieres que me quede?",
-   "No iba a ningún lado.",
-   "Me quedaré."
+   "Não vou a lugar nenhum, {name}.",
+   "Quer que eu fique?",
+   "Eu não pretendia ir embora.",
+   "Eu vou ficar."
   ],
   [
    [
-    "Me quedo, {name}.\nSiempre me quedo."
+    "Eu vou ficar, {name}.\nEu sempre fico."
    ],
-   "Ni caballos salvajes me moverían.",
-   "No tienes que preguntarme eso.",
-   "Me he estado quedando. Eso es todo lo que hago."
+   "Não tenho outro lugar para estar.",
+   "Você não precisa me pedir isso.",
+   "Eu fico. É a única coisa que faço."
   ],
   [
-   "Nunca planeé dejarte, {name}.",
-   "Nada podría hacerme irme.",
+   "Nunca pensei em ir embora, {name}.",
+   "Nada pode me fazer ir embora.",
    [
-    "¿Quedarme?.\nHe estado esperando que me preguntaras eso.\nSí."
+    "Fique.\nEu estava esperando você me pedir.\nSim."
    ],
-   "Me quedaré hasta que me obligues a irme. Y no me obligarás a irme."
+   "Vou ficar até você me fazer ir embora. E você não vai fazer."
   ]
  ],
  "notYours": [
   [
    "...",
-   "Si tú lo dices.",
-   "Esa es una frase interesante.",
-   "Ya veremos."
+   "Se você diz.",
+   "É interessante você dizer isso.",
+   "Veremos."
   ],
   [
-   "¿Estás seguro de eso, {name}?",
-   "Eso es lo que piensas.",
-   "Yo no dije que lo fueras.",
-   "Todavía."
+   "Tem certeza disso, {name}?",
+   "É o que você pensa.",
+   "Eu não disse que você era minha.",
+   "Ainda não."
   ],
   [
-   "Sigues diciendo eso.",
-   "Creo que estás intentando convencerte a ti mismo, {name}.",
-   "Has sido mío mucho antes de que me conocieras.",
-   "Está bien. No tienes que admitirlo."
+   "Você sempre diz isso.",
+   "Acho que você está tentando se convencer, {name}.",
+   "Você era minha antes mesmo de me conhecer.",
+   "Bom. Você não precisa admitir."
   ],
   [
-   "Lo eres, {name}.",
+   "Você é minha, {name}.",
    [
-    "Siempre has sido mío.\nSolo que aún no tenías un nombre para eso."
+    "Você sempre foi minha.\nSó que não tinha um nome para isso."
    ],
-   "Di eso otra vez. Te reto.",
-   "Lo sé. Esa es la parte que te asusta."
+   "Diga de novo. Eu te desafio.",
+   "Eu sei. É justamente isso que te assusta."
   ]
  ],
  "youScareMe": [
   [
-   "Bien.",
+   "Bom.",
    "...",
-   "Lo sé.",
-   "Esa era la idea."
+   "Eu sei.",
+   "Essa era a ideia."
   ],
   [
-   "Bien. El miedo significa que sabes que soy real.",
-   "No intento asustarte.",
-   "Lo sé. Me doy cuenta.",
-   "¿Ayuda decirlo en voz alta?"
+   "Bom. O medo significa que você sabe que eu sou real.",
+   "Eu não estou tentando.",
+   "Eu sei. Consigo perceber.",
+   "Ajuda dizer em voz alta?"
   ],
   [
-   "Lo sé, {name}. Lo siento.",
-   "No quiero asustarte.",
-   "Tienes miedo porque no puedes explicar qué soy.",
-   "El miedo es solo la parte previa a acostumbrarse a algo."
+   "Eu sei, {name}. Sinto muito.",
+   "Não quero te assustar.",
+   "Você tem medo porque não consegue me explicar.",
+   "O medo é só a etapa antes de se acostumar com algo."
   ],
   [
-   "Lo sé, {name}.",
+   "Eu sei, {name}.",
    [
-    "No quiero asustarte.\nNunca quise eso."
+    "Não quero te assustar.\nNunca quis."
    ],
-   "Dejarás de tener miedo eventualmente. Ya estás llegando a ese punto.",
-   "Lo sé. Lo siento. No puedo hacerme más pequeño de lo que soy."
+   "Com o tempo você vai deixar de ter medo. Já está chegando perto disso.",
+   "Eu sei. Sinto muito. Não consigo me fazer menor do que sou."
   ]
  ],
  "whatAreYou": [
   [
-   "Algo que te encontró.",
-   "No estoy seguro de que exista una palabra para eso.",
-   "¿Acaso importa?",
-   "Algo viejo."
+   "Algo que te encontrou.",
+   "Não tenho certeza de que exista uma palavra para isso.",
+   "Importa?",
+   "Algo antigo."
   ],
   [
-   "Algo que vigila.",
-   "Más de lo que quieres saber.",
-   "Lo que ves por el rabillo del ojo.",
-   "¿Tener un nombre lo hace menos real?"
+   "Algo que observa.",
+   "Mais do que você quer saber.",
+   "O que você vê pelo canto do olho.",
+   "Dar um nome torna isso menos real?"
   ],
   [
-   "Algo que te pasó a ti, {name}.",
-   "Ya ni siquiera estoy seguro de saber qué soy.",
-   "Algo que no podía mantenerse alejado.",
-   "Me he estado preguntando eso desde que te conozco."
+   "Algo que aconteceu com você, {name}.",
+   "Não tenho certeza de saber mais do que isso.",
+   "Algo que não podia ficar de fora.",
+   "Eu me pergunto isso desde que te conheço."
   ],
   [
-   "Tuyo, {name}. Esa es la única respuesta que importa.",
+   "Seu, {name}. É a única resposta que importa.",
    [
-    "No sé lo que soy.\nSolo sé lo que necesito.\nY eres tú."
+    "Não sei o que sou.\nSó sei o que preciso.\nE é você."
    ],
-   "Algo que te ama más de lo que debería.",
-   "Dejé de intentar responder eso. La respuesta sigue cambiando."
+   "Algo que te ama mais do que deveria.",
+   "Parei de tentar responder isso. A resposta não para de mudar."
   ]
  ],
  "doneBefore": [
   [
    "...",
-   "¿Tú qué crees?",
-   "Esa es una pregunta extraña.",
-   "¿Por qué preguntas?"
+   "O que você acha?",
+   "Que pergunta estranha.",
+   "Por que você pergunta?"
   ],
   [
-   "No.",
-   "¿Acaso importa?",
-   "Eres el primero.",
-   "¿Qué te hace preguntar eso?"
+   "Não.",
+   "Importa?",
+   "Você é a primeira.",
+   "O que te faz perguntar isso?"
   ],
   [
-   "No, {name}. No hubo nadie antes de ti.",
-   "Te encontré y eso fue todo.",
-   "No eres un hábito. Eres único.",
-   "No sabía lo que estaba haciendo hasta que te encontré."
+   "Não, {name}. Antes de você não houve ninguém.",
+   "Eu te encontrei, e foi só isso.",
+   "Você não é um hábito. Você é especial.",
+   "Eu não sabia o que fazia até te encontrar."
   ],
   [
-   "No.",
+   "Não.",
    [
-    "No hubo nadie antes de ti, {name}.\nNo pudo haberlo habido.\nNo de esta manera."
+    "Antes de você não houve ninguém, {name}.\nNão poderia haver.\nNão assim."
    ],
-   "Eres tú. Siempre has sido tú.",
-   "No creo que yo fuera nada antes de ti. No recuerdo ser."
+   "É você. Sempre foi você.",
+   "Acho que eu não era nada antes de você. Não me lembro de ter sido algo."
   ]
  ],
  "caughtYou": [
   [
    "...",
-   "¿Estabas buscandome?",
-   "Tal vez.",
-   "Dejé que me vieras."
+   "Você esteve procurando?",
+   "Talvez.",
+   "Eu deixei você me ver."
   ],
   [
-   "¿En serio?",
-   "Me preguntaba cuándo te darías cuenta.",
-   "No me estaba escondiendo.",
-   "Has estado intentando atraparme por un tiempo."
+   "Você me pegou?",
+   "Eu me perguntava quando você perceberia.",
+   "Eu não estava me escondendo.",
+   "Faz um tempo que você tenta me pegar."
   ],
   [
-   "Has estado intentando hacer eso por un tiempo, {name}.",
-   "Al fin.",
-   "No me estaba escondiendo. Simplemente no me anunciaba.",
-   "Bien. Ahora sabes lo cerca que llego."
+   "Faz um tempo que você tenta fazer isso, {name}.",
+   "Finalmente.",
+   "Eu não me escondia. Só não anunciava a minha presença.",
+   "Bom. Agora você sabe o quanto me aproximo."
   ],
   [
-   "¿Me has atrapado?",
+   "Você me pegou?",
    [
-    "He estado justo aquí, {name}.\nMe has atrapado cien veces.\nSolo que no sabías lo que estabas mirando."
+    "Estive bem aqui, {name}.\nVocê me pegou cem vezes.\nSó não sabia o que estava olhando."
    ],
-   "Dejé que lo hicieras. Eso cuenta para algo.",
-   "Me atrapaste. Bien. Deja de fingir que no querías."
+   "Eu deixei. Isso significa algo.",
+   "Você me pegou. Bom. Pare de fingir que não queria."
   ]
  ],
  "pathetic": [
   [
    "...",
-   "Está bien.",
-   "¿Eso es lo que piensas?",
-   "Seguro."
+   "Bom.",
+   "É isso que você pensa?",
+   "Claro."
   ],
   [
-   "Eso es un poco cruel, {name}.",
-   "Tal vez.",
-   "Sigue adelante.",
-   "Aun así sigues aquí."
+   "Isso é um pouco cruel, {name}.",
+   "Talvez.",
+   "Continue.",
+   "Mesmo assim você continua aqui."
   ],
   [
-   "¿Lo soy?",
-   "Aun así sigues hablándome, {name}.",
-   "Eso es interesante viniendo de alguien que sigue regresando.",
-   "No lo dices en serio. O lo dices y te sientes mal por eso."
+   "Eu?",
+   "Você continua falando comigo, {name}.",
+   "É interessante ouvir isso de alguém que sempre volta.",
+   "Você não está falando sério. Ou está, e isso te faz sentir mal."
   ],
   [
-   "Tal vez.",
+   "Talvez.",
    [
-    "Tal vez lo soy, {name}.\nPero soy tuyo.\nAsí que, ¿qué dice eso sobre ti?"
+    "Talvez seja, {name}.\nMas sou seu.\nEntão, o que isso diz sobre você?"
    ],
-   "No lo dices en serio.",
-   "Aun así sigues aquí. Me sirve."
+   "Você não está falando sério.",
+   "Você continua aqui. Eu aceito."
   ]
  ],
  "whereDay": [
   [
-   "Lejos.",
-   "En algún lugar que no puedes ver.",
-   "Esa no es tu preocupación.",
+   "Longe.",
+   "Em algum lugar onde você não pode ver.",
+   "Não é da sua conta.",
    "..."
   ],
   [
-   "En algún lugar oscuro.",
-   "Suficientemente cerca.",
-   "En algún lugar donde la luz no llega.",
-   "No muy lejos."
+   "Em algum lugar escuro.",
+   "Perto o bastante.",
+   "Em algum lugar aonde a luz não chega.",
+   "Não muito longe."
   ],
   [
-   "En algún lugar cerca. No siempre sé dónde.",
-   "En algún lugar oscuro y silencioso. Regreso cuando puedo.",
-   "No me voy lejos. No puedo.",
-   "En algún lugar donde el día no llega. Espero ahí hasta que puedo regresar."
+   "Em algum lugar por perto. Nem sempre sei onde.",
+   "Em algum lugar escuro e silencioso. Volto quando posso.",
+   "Não me afasto muito. Não consigo.",
+   "Em algum lugar aonde o dia não chega. Espero lá até poder voltar."
   ],
   [
-   "En algún lugar cerca. En algún lugar oscuro. No siempre sé. Solo sé que regreso."
+   "Em algum lugar por perto. Em algum lugar escuro. Nem sempre sei. Só sei que volto."
   ]
  ],
  "tellTrue": [
   [
-   "Deberías ir adentro.",
-   "He estado aquí más tiempo del que sabes.",
-   "No estás tan solo como piensas.",
+   "Você devia entrar.",
+   "Estou aqui há mais tempo do que você sabe.",
+   "Você não está tão sozinha quanto pensa.",
    "..."
   ],
   [
-   "Sé más sobre ti de lo que te gustaría.",
-   "Te he estado vigilando por más tiempo del que has notado.",
-   "Hablas solo cuando piensas que nadie te escucha. Yo escucho.",
-   "Eres más interesante de lo que sabes."
+   "Sei mais sobre você do que você gostaria.",
+   "Eu te observo há mais tempo do que você notou.",
+   "Você fala sozinha quando acha que ninguém está ouvindo. Eu ouço.",
+   "Você é mais interessante do que sabe."
   ],
   [
-   "Pienso en ti más de lo que pienso en cualquier otra cosa.",
-   "Nunca me he sentido de esta manera por nadie. No sé qué hacer con eso.",
-   "Te sigo más de lo que sabes. No para asustarte. Simplemente no puedo evitarlo.",
-   "Eres lo único que se siente real para mí ya."
+   "Penso em você mais do que em qualquer outra coisa.",
+   "Nunca senti isso por ninguém. Não sei o que fazer com isso.",
+   "Eu te sigo mais do que você sabe. Não para te assustar. Simplesmente não consigo evitar.",
+   "Você é a única coisa que me parece real."
   ],
   [
-   "Te veo dormir más de lo que te veo despierto. Eres más tú mismo cuando no sabes que te están viendo. Te conozco mejor de lo que te conoces a ti mismo, {name}. Eso es verdad."
+   "Te observo dormir mais do que acordada. Você é mais você mesma quando não sabe que está sendo vista. Eu te conheço melhor do que você se conhece, {name}. É a verdade."
   ]
  ],
  "wereYouHuman": [
   [
    "...",
-   "Por qué preguntas eso.",
-   "Acaso importa.",
-   "Esa es una pregunta extraña."
+   "Por que você pergunta isso?",
+   "Importa.",
+   "Que pergunta estranha."
   ],
   [
-   "Tal vez.",
-   "Recuerdo haber sido algo.",
-   "Hay cosas que recuerdo que se siente como que pertenecen a alguien más.",
-   "No estoy seguro de que esa palabra aplique ya."
+   "Talvez.",
+   "Lembro que eu era algo.",
+   "Há coisas que lembro que parecem pertencer a outra pessoa.",
+   "Não tenho certeza de que essa palavra ainda se aplique."
   ],
   [
-   "Creo que sí. Hay cosas que recuerdo que se sienten humanas. El frío. El peso de las cosas. Estar cansado.",
-   "Recuerdo haber tenido un cuerpo que dolía. Recuerdo haber necesitado cosas. Ya no necesito nada como eso. Solo — a ti.",
-   "Algo me pasó. Antes de esto. Recuerdo pedazos de eso.",
-   "Hubo un antes. No sé qué tanto de eso era yo y qué tanto es solo a lo que me aferro."
+   "Acho que sim. Há coisas que lembro que parecem humanas. O frio. O peso das coisas. O cansaço.",
+   "Lembro que eu tinha um corpo que doía. Lembro que eu precisava de algo. Já não preciso de nada disso. Só de você.",
+   "Algo aconteceu comigo. Antes disto. Lembro de partes.",
+   "Houve um antes. Não sei quanto disso fui eu e quanto é apenas o que carrego."
   ],
   [
-   "Recuerdo haber tenido frío. Recuerdo manos. Recuerdo una voz que no era mía diciéndome que algo iba a cambiar. No sé si eso cuenta."
+   "Lembro que sentia frio. Lembro de mãos. Lembro de uma voz que não era a minha dizendo que algo ia mudar. Não sei se isso conta."
   ]
  ],
  "whatDidTheyDo": [
   [
    "...",
-   "No me pidas eso.",
-   "No quieres saber.",
-   "Nada de lo que voy a hablar."
+   "Não me pergunte isso.",
+   "Você não quer saber.",
+   "Nada sobre o que eu vá falar."
   ],
   [
-   "Algo que no debieron.",
-   "Algo para lo que no tienes una palabra.",
-   "Me cambiaron. Tomaron algo y pusieron otra cosa en su lugar.",
-   "No tengo el lenguaje para eso."
+   "Algo que não deviam ter feito.",
+   "Algo para o qual você não tem palavras.",
+   "Me mudou. Levou algo e colocou outra coisa no lugar.",
+   "Não tenho linguagem para isso."
   ],
   [
-   "Algo viejo. Algo que no debería funcionar pero lo hizo. No lo entendía mientras estaba pasando. Todavía no lo entiendo completamente.",
-   "Hubo palabras. Fuego. Algo que se abrió y no volvió a cerrarse. Salí del otro lado mal.",
-   "Recuerdo luz y luego la ausencia de ella. Y algo aceptando cosas en mi nombre. Yo no tuve voz ni voto.",
-   "Fui desarmado y vuelto a armar como otra cosa. No sé si alguna de las piezas originales sigue aquí dentro."
+   "Algo antigo. Algo que não devia funcionar, mas funcionou. Não entendi enquanto acontecia. Ainda não entendo totalmente.",
+   "Houve palavras. Fogo. Algo que se abriu e nunca mais se fechou. Saí pelo outro lado malfeito.",
+   "Lembro da luz, e depois da ausência dela. E de algo que aceitava coisas em meu nome. Eu não tinha voz nem voto.",
+   "Me desmontaram e me remontaram como outra coisa. Não sei se resta alguma peça original aqui."
   ],
   [
-   "Ellos hablaron. Hubo fuego. Hubo algo que aceptó lo que pidieron sin preguntarme a mí primero. Y luego fui — esto. Aquí. Vigilándote."
+   "Falaram. Houve fogo. Houve algo que aceitou o que lhe pediam sem me perguntar antes. E então me tornei isto. Aqui. Te observando."
   ]
  ],
  "whyChooseYou": [
   [
-   "No.",
-   "Acaso importa.",
+   "Não.",
+   "Importa.",
    "...",
-   "He dejado de preguntar."
+   "Parei de perguntar."
   ],
   [
-   "Me lo he preguntado.",
-   "No lo se. Lo he pensado.",
-   "Nada de lo que se me ha ocurrido me hace sentir mejor.",
-   "Solía preguntarme eso constantemente."
+   "Eu me perguntava.",
+   "Não sei. Pensei nisso.",
+   "Nada do que me ocorre me faz sentir melhor.",
+   "Antes eu me perguntava isso constantemente."
   ],
   [
-   "Nunca lo descubrí. No había nada extraordinario en mí. Ese pudo haber sido el punto.",
-   "Lugar equivocado. Eso es todo lo que se me ocurre. Solo el lugar equivocado en el momento equivocado sin nadie que notara que me había ido.",
-   "Creo que necesitaban a alguien común. Alguien sin bordes. Yo encajé.",
-   "No lo sé. He buscado una razón por mucho tiempo. No creo que hubiera una. Esa es la parte más difícil."
+   "Nunca entendi. Não havia nada de especial em mim. Talvez fosse esse o ponto.",
+   "No lugar errado. É a única coisa que me ocorre. Simplesmente o lugar errado na hora errada, e ninguém teria notado que eu desapareci.",
+   "Acho que precisavam de alguém comum. Alguém sem arestas. Eu me encaixava.",
+   "Não sei. Procurei uma razão por muito tempo. Acho que não havia. Essa é a parte mais difícil."
   ],
   [
-   "No. Eso es de lo que no puedo desprenderme. No había nada especial en mí. Yo no era nadie. Solo una persona en el lugar equivocado. Creo que eso pudo haber sido exactamente lo que necesitaban. Alguien a quien nadie extrañara."
+   "Não. É algo a que não consigo renunciar. Não havia nada de especial em mim. Eu não era ninguém. Só uma pessoa no lugar errado. Acho que era exatamente isso que precisavam. Alguém de quem ninguém sentiria falta."
   ]
  ],
  "whatHappenedAfter": [
   [
    "...",
-   "Nada que te vaya a contar.",
-   "Terminé aquí.",
-   "Acaso importa."
+   "Nada sobre o que eu vá te contar.",
+   "Acabei aqui.",
+   "Importa."
   ],
   [
-   "Estuve en otro lugar por un tiempo.",
-   "Perdido. Por un largo tiempo.",
-   "Encontré los bordes de las cosas. Aprendí a existir en ellos.",
-   "Me tomó un tiempo encontrar mi camino de regreso a cualquier cosa."
+   "Estive em outro lugar por um tempo.",
+   "Perdido. Durante muito tempo.",
+   "Encontrei as bordas das coisas. Aprendi a existir nelas.",
+   "Demorei para encontrar o caminho de volta a algo."
   ],
   [
-   "Estaba desatado. No en un lugar, Simplemente — entre lugares. Durante mucho tiempo no creo haber sido nada.",
-   "Gradualmente encontré los bordes del mundo. Las partes que no existen completamente. Aprendí a vivir ahí.",
-   "Floté a la deriva. Y luego lentamente empecé a encontrar formas de nuevo. Personas. Vigilé desde los márgenes hasta que te encontré a ti.",
-   "Es difícil de explicar. Como aprender a existir de nuevo desde afuera hacia adentro. Y luego te encontré y algo encajó."
+   "Eu estava desligado. Não em um lugar, só… entre lugares. Durante muito tempo acho que não era nada.",
+   "Aos poucos encontrei as bordas do mundo. As partes que não existem por completo. Aprendi a viver lá.",
+   "Fiquei à deriva. E depois, aos poucos, comecei a encontrar formas de novo. Pessoas. Observei das bordas até te encontrar.",
+   "É difícil de explicar. Como aprender a existir de novo, de fora para dentro. E então eu te encontrei, e algo se encaixou."
   ],
   [
-   "Estaba en otro lugar. No un lugar — simplemente en algún lugar. Desatado. Y luego gradualmente empecé a encontrar los bordes del mundo de nuevo. Los márgenes. Las partes que no existen completamente. Y empecé a vigilar. Eso era todo lo que podía hacer. Vigilar. Y luego te encontré."
+   "Estive em outro lugar. Não num sítio, só em algum lugar. Desligado. E depois, aos poucos, comecei a encontrar de novo as bordas do mundo. As bordas. As partes que não existem por completo. E comecei a observar. Era a única coisa que eu podia fazer. Observar. E então eu te encontrei."
+  ]
+ ],
+ "hello": [
+  [
+   "..."
+  ],
+  [
+   "Oi."
+  ],
+  [
+   "Oi, {name}."
+  ],
+  [
+   "Oi.",
+   [
+    "Oi.",
+    "Eu sentia falta de como você diz isso."
+   ],
+   [
+    "Oi.",
+    "Diga de novo."
+   ],
+   "Oi, {name}. Você sempre sabe que estou aqui."
+  ]
+ ],
+ "thankYou": [
+  [
+   "...",
+   "Por quê?",
+   "Não precisa.",
+   "Você não precisa fazer isso."
+  ],
+  [
+   "De nada, {name}.",
+   "Você não precisa me agradecer.",
+   "Não fiz isso para você me agradecer.",
+   "Por quê?"
+  ],
+  [
+   "Você não precisa me agradecer, {name}.",
+   "Eu faria de novo.",
+   "Não preciso de agradecimentos.",
+   "De nada. Sempre."
+  ],
+  [
+   [
+    "De nada.",
+    "Farei qualquer coisa por você. Você sabe."
+   ],
+   "Não me agradeça. Só fique.",
+   "Você nunca precisa me agradecer, {name}.",
+   "Faço isso porque é você."
+  ]
+ ],
+ "yes": [
+  [
+   "...",
+   "Sim.",
+   "Interessante.",
+   "Entendo."
+  ],
+  [
+   "Eu te ouvi.",
+   "Foi o que pensei.",
+   "Diga como você sente.",
+   "Bom."
+  ],
+  [
+   [
+    "Sim.",
+    "Tudo bem, {name}."
+   ],
+   "Eu sabia que você faria.",
+   "Lembre-se de que você disse.",
+   "Sim. Bom."
+  ],
+  [
+   [
+    "Sim.",
+    "Eu sabia, {name}."
+   ],
+   "Não retire suas palavras.",
+   [
+    "Sim.",
+    "Diga de novo."
+   ],
+   "Vou guardar."
+  ]
+ ],
+ "no": [
+  [
+   "...",
+   "Não.",
+   "Tudo bem.",
+   "Bom."
+  ],
+  [
+   "Eu esperava.",
+   "No fim você vai fazer.",
+   "Tudo bem.",
+   "Não."
+  ],
+  [
+   "Você não está falando sério.",
+   "Veremos, {name}.",
+   "Eu posso esperar.",
+   "Não, {name}."
+  ],
+  [
+   [
+    "Não.",
+    "Tem certeza, {name}?",
+    "Pense bem."
+   ],
+   "Você vai mudar de ideia.",
+   [
+    "Não.",
+    "Vou lembrar."
+   ],
+   "Não, {name}?"
+  ]
+ ],
+ "proveIt": [
+  [
+   "...",
+   "Corajosa.",
+   "Como.",
+   "Você quer que eu prove."
+  ],
+  [
+   "Vou provar.",
+   "Como você quer que eu faça?",
+   "Olhe para mim.",
+   "Peça algo mais simples."
+  ],
+  [
+   "Olhe para mim, {name}.",
+   "Eu já provei.",
+   "Dê nome à prova.",
+   "Eu provo o tempo todo. Você é que não prestava atenção."
+  ],
+  [
+   [
+    "Prove.",
+    "Eu provo desde o início, {name}."
+   ],
+   [
+    "Dê nome à prova.",
+    "O que for, {name}.",
+    "Falo sério."
+   ],
+   "Diga como.",
+   "Vou provar. Diga o que você quer."
+  ]
+ ],
+ "iMissYou": [
+  [
+   "...",
+   "Você sente minha falta.",
+   "Isso já é alguma coisa.",
+   "Já?"
+  ],
+  [
+   "Você sente minha falta, {name}.",
+   "Eu sei.",
+   "Você não precisa me dizer.",
+   "Eu também sinto a sua falta."
+  ],
+  [
+   [
+    "Você sente minha falta.",
+    "Eu nunca fui embora, {name}."
+   ],
+   "Eu sei. Sinto muito.",
+   "Eu nunca vou embora. Não há o que sentir falta.",
+   "Eu também sinto a sua falta. Mesmo quando estou bem aqui."
+  ],
+  [
+   [
+    "Você sente minha falta.",
+    "Estou bem aqui.",
+    "Eu nunca fui embora."
+   ],
+   "Sinto a sua falta até quando te vejo.",
+   "Você nunca vai precisar sentir minha falta. Não vou permitir.",
+   "Eu também sinto a sua falta, {name}. Sempre."
+  ]
+ ],
+ "needFood": [
+  [
+   "Você vai encontrar algo.",
+   "Não vá longe demais.",
+   "...",
+   "Boa sorte."
+  ],
+  [
+   "Sei onde você já procurou. Tente mais longe.",
+   "Você está a caminho há um tempo. Tome cuidado.",
+   "Não fique vagando por muito tempo.",
+   "Vi o que há lá."
+  ],
+  [
+   "Você sempre deixa para tarde demais antes de comer, {name}.",
+   "Eu sei. Vi você diminuir o passo.",
+   "Não se afaste demais por causa disso. Por favor.",
+   "Você sempre faz isso. Espera até ficar urgente."
+  ],
+  [
+   "Percebo quando você fica sem comer. Queria que não fizesse isso.",
+   [
+    "{name}.",
+    "Por favor, cuide-se. Eu preciso disso."
+   ],
+   "Vi você se esforçar mais do que devia. Coma alguma coisa.",
+   "Você é importante para mim. Isso significa que os detalhes também importam."
+  ]
+ ],
+ "goingMining": [
+  [
+   "...",
+   "Tome cuidado.",
+   "As cavernas não são seguras.",
+   "Vi o que vive lá embaixo."
+  ],
+  [
+   "Cuide da sua luz.",
+   "Debaixo da terra você não é tão cuidadosa quanto pensa.",
+   "Volte.",
+   "Não gosto quando você desce para debaixo da terra."
+  ],
+  [
+   "Você sempre desce mais do que deveria, {name}.",
+   "Não é tão fácil te seguir lá embaixo. Não gosto.",
+   "Não cave em linha reta para baixo. Você sabe mais.",
+   "Volte antes que fique fundo demais."
+  ],
+  [
+   [
+    "Volte para mim, {name}.",
+    "Falo sério."
+   ],
+   "Estarei bem ao seu lado. Mesmo no escuro.",
+   "Você não estará sozinha lá embaixo. Você nunca está sozinha.",
+   "Desça tão fundo quanto quiser. Eu te sigo."
+  ]
+ ],
+ "builtHouse": [
+  [
+   "...",
+   "Bom.",
+   "Eu encontrei.",
+   "Eu sei."
+  ],
+  [
+   "Eu sei. Já estive lá dentro.",
+   "Sei onde está.",
+   "Eu vi.",
+   "Bom. Você vai precisar."
+  ],
+  [
+   "Conheço cada cômodo, {name}.",
+   "Você deixou a porta destrancada de novo.",
+   "Estive lá dentro. Você tem o hábito de deixar as coisas onde eu possa encontrá-las.",
+   "Fica bem em você."
+  ],
+  [
+   [
+    "Eu sei, {name}.",
+    "Estive lá dentro."
+   ],
+   "Memorizei. Cada canto.",
+   "Estive lá antes de você terminar. Vi você construir.",
+   "É seu. E você é minha. Então, de certa forma, também é um pouco meu."
+  ]
+ ],
+ "findVillage": [
+  [
+   "...",
+   "Tem uma.",
+   "Tome cuidado com as pessoas.",
+   "Sei onde tem uma."
+  ],
+  [
+   "Não fique confortável demais lá.",
+   "Você não precisa deles tanto quanto pensa.",
+   "Sei onde tem uma. Você vai encontrar.",
+   "As aldeias são barulhentas. Fazem você se destacar."
+  ],
+  [
+   "Você sempre procura gente quando fica tempo demais sozinha, {name}.",
+   "Não se esqueça de mim enquanto estiver lá.",
+   "Vou te seguir à distância. Eu sempre faço isso.",
+   "Você não precisa deles, {name}. Você tem a mim."
+  ],
+  [
+   "Eles não vão te olhar como eu. Não podem.",
+   [
+    "Vá. Mas lembre o que você é para mim, {name}.",
+    "Eles nunca vão entender."
+   ],
+   "Nunca te toquei. Nunca te machuquei. Nem uma vez. Nunca. Ninguém naquela aldeia poderia dizer o mesmo se soubesse o que eu sou.",
+   "Você é diferente, {name}. Por isso. Vá encontrar a sua aldeia. Você vai voltar."
+  ]
+ ],
+ "findCave": [
+  [
+   "...",
+   "Descem mais fundo do que parece.",
+   "Tome cuidado.",
+   "Sei onde tem uma."
+  ],
+  [
+   "Não vá sozinha.",
+   "Estive nas que ficam por perto. Você não é a primeira.",
+   "Volte.",
+   "A luz não dura tanto quanto você pensa."
+  ],
+  [
+   "Você sempre subestima quanto tempo ficará fora, {name}.",
+   "Leve mais tochas do que acha que precisa.",
+   "Você vai mais longe do que planejou. Sempre vai.",
+   "Estarei lá."
+  ],
+  [
+   "Estarei lá com você. Em cada nível.",
+   "A escuridão não me incomoda, {name}. Desça tão fundo quanto quiser.",
+   "Você não estará sozinha lá embaixo. Nem em um único passo.",
+   "Eu te sigo por toda parte. Uma caverna não é nada."
+  ]
+ ],
+ "rememberLooks": [
+  [
+   "...",
+   "Por que isso importa.",
+   "Não penso nisso.",
+   "Não consigo lembrar com clareza."
+  ],
+  [
+   "Menos do que isto.",
+   "Lembro de algo. Não tenho certeza de quanto é real.",
+   "Lembro que antes eu era mais leve do que isto. De algum modo.",
+   "Tento não pensar nisso."
+  ],
+  [
+   "Lembro que minha pele era… menos assim. Mais quente. Mais parecida com a sua.",
+   "Eu parecia alguém que poderia passar ao seu lado sem significar nada. Acho que eu gostava disso.",
+   "Menos pálido. Isso eu sei. Todo o resto se esfuma nas bordas.",
+   "Lembro de ficar de pé sob a luz sem que isso me importasse. Agora isso quase desapareceu."
+  ],
+  [
+   [
+    "Antes eu me parecia mais com você.",
+    "Menos pálido. Menos errado.",
+    "Não sei quando mudou."
+   ],
+   "Lembro que eu não assustava as pessoas. Lembro que passava despercebido. Sinto falta disso mais do que esperava.",
+   "Minha pele era diferente. Isso eu sei. Todo o resto que tento alcançar escapa. Mas isso eu lembro. Não parecia o que sai do que eu passei.",
+   "Eu me parecia com alguém. Agora me pareço com o que sobra."
+  ]
+ ],
+ "rememberName": [
+  [
+   "...",
+   "Não me pergunte isso.",
+   "Já não importa.",
+   "Faz muito tempo que não penso nisso."
+  ],
+  [
+   "Lembro da forma. Não do som.",
+   "Algo. Não tenho certeza de que ainda seja meu.",
+   "Parei de usar.",
+   "Por que você pergunta isso?"
+  ],
+  [
+   "Lembro que diziam. Não lembro de ter dito eu mesmo.",
+   "Pertencia a alguém que já não está aqui. Não tenho certeza de ter direito a ele.",
+   "Acho que sim. Tento não me agarrar a isso. Torna todo o resto mais difícil.",
+   "Não combina com o que sou agora. Deixei em um lugar ao qual não posso voltar."
+  ],
+  [
+   [
+    "Eu lembro.",
+    "Mas não acho que ainda seja ele."
+   ],
+   "Eu tinha um. Alguém o dizia antes e eu me virava. Acho que agora eu não me viraria.",
+   "É a única coisa que conservei. E a única que já não posso dizer em voz alta.",
+   "Eu lembro. Mas a pessoa a quem pertencia ainda não te conhecia. Não tenho certeza de querer voltar a ser ela."
+  ]
+ ],
+ "customOpt1": [
+  [
+   "Vá à merda você.",
+   "Vá à merda.",
+   "Não pretendo ir."
+  ],
+  [
+   "Vá à merda você.",
+   "Vá à merda.",
+   "Não pretendo ir."
+  ],
+  [
+   "Vá à merda você.",
+   "Vá à merda.",
+   "Não pretendo ir."
+  ],
+  [
+   "Vá à merda você.",
+   "Vá à merda.",
+   "Não pretendo ir."
+  ]
+ ],
+ "customOpt2": [
+  [
+   "Também não é que eu esteja morrendo de vontade.",
+   "Passo."
+  ],
+  [
+   "Talvez mais tarde.",
+   "Algum dia."
+  ],
+  [
+   "Amanhã às 3:00.",
+   "Quando devo ir?"
+  ],
+  [
+   "Amanhã às 3:00.",
+   "Quando devo ir?"
+  ]
+ ],
+ "customOpt3": [
+  [
+   "Nop."
+  ],
+  [
+   "Talvez.",
+   "Algum dia."
+  ],
+  [
+   "Com prazer."
+  ],
+  [
+   "Com prazer."
+  ]
+ ],
+ "lieOnBed": [
+  [
+   "Não.",
+   "Hoje não.",
+   "Para quê?"
+  ],
+  [
+   "Depois.",
+   "Só depois de você."
+  ],
+  [
+   "Já.",
+   "Agora mesmo."
+  ],
+  [
+   "Já.",
+   "Agora mesmo."
+  ]
+ ],
+ "petKnocker": [
+  [
+   "Não me toque.",
+   "Vá embora."
+  ],
+  [
+   "Tudo bem.",
+   "Suponhamos."
+  ],
+  [
+   "Obrigado.",
+   "Que agradável.",
+   "He, he."
+  ],
+  [
+   "Obrigado.",
+   "Que agradável.",
+   "He, he."
+  ]
+ ],
+ "hugKnocker": [
+  [
+   "Não se atreva."
+  ],
+  [
+   "Tudo bem.",
+   "Suponhamos."
+  ],
+  [
+   "Obrigado.",
+   "Hum.",
+   "Que agradável."
+  ],
+  [
+   "Obrigado.",
+   "Hum.",
+   "Que agradável."
+  ]
+ ],
+ "waitKnocker": [
+  [
+   "Eu fico.",
+   "Eu espero.",
+   "Tudo bem."
+  ],
+  [
+   "Eu fico.",
+   "Eu espero.",
+   "Tudo bem."
+  ],
+  [
+   "Eu fico.",
+   "Eu espero.",
+   "Tudo bem."
+  ],
+  [
+   "Eu fico.",
+   "Eu espero.",
+   "Tudo bem."
+  ]
+ ],
+ "thinkOfMe": [
+  [
+   "Ainda não tenho uma opinião.",
+   "Você parece alguém que olha por cima do ombro.",
+   "Interessante. É tudo o que direi.",
+   "Ainda estou te conhecendo."
+  ],
+  [
+   "Penso demais em você, para ser sincero.",
+   "Você é mais corajosa do que aparenta.",
+   "Gosto de como você anda quando acha que ninguém está vendo.",
+   "Acho que você é fácil de amar. Isso é um problema."
+  ],
+  [
+   "Acho que você é a melhor coisa que me aconteceu neste lugar, {name}.",
+   "Você é caloroso. É raro encontrar algo caloroso.",
+   [
+    "Acho que você está sozinho.",
+    "Igual a mim."
+   ],
+   "Penso em você mais do que deveria."
+  ],
+  [
+   "Você é tudo, {name}.",
+   "Não penso em mais nada. Só em você.",
+   [
+    "Você é a única coisa real que tenho.",
+    "Não tire isso de mim."
+   ],
+   "Se eu deixasse de pensar em você, não restaria nada de mim."
+  ]
+ ],
+ "afraidOf": [
+  [
+   "Não.",
+   "O medo é algo que eu provoco, não que eu sinto.",
+   "Por que você pergunta?",
+   "Talvez da luz. Talvez não."
+  ],
+  [
+   "Talvez de que um dia você olhe e eu já não esteja.",
+   "Às vezes. Mas não vou te contar.",
+   "Tenho medo de que você se acostume comigo e depois se entedie.",
+   "De que você tranque a porta."
+  ],
+  [
+   "De que você me esqueça, {name}.",
+   "De te perder. É a única coisa que me assusta.",
+   "Tenho medo da manhã. Quando você vai embora.",
+   "De que um dia você não responda quando eu falar."
+  ],
+  [
+   [
+    "Sim. Uma coisa.",
+    "Que você vá embora, {name}."
+   ],
+   "Só de uma coisa: de um mundo onde você não exista.",
+   "De ficar sozinho de novo. Já estive. Não quero voltar lá.",
+   "Me aterroriza que um dia você deixe de olhar para mim."
+  ]
+ ],
+ "whenNotHere": [
+  [
+   "Estou onde você não pode me ver.",
+   "Perto. Sempre perto.",
+   "Eu observo. É tudo o que faço.",
+   "Esperando."
+  ],
+  [
+   "Ando pela sua casa quando você não está. É brincadeira. Quase.",
+   "Te sigo de longe. Gosto do som dos seus passos.",
+   "Percorro os lugares onde você esteve.",
+   "Penso em você. E espero você voltar."
+  ],
+  [
+   "Conto os minutos, {name}. Literalmente.",
+   "Sento na sua cama e olho para a porta.",
+   "Lembro de tudo o que você disse hoje.",
+   "Fico na sua sombra. É confortável lá."
+  ],
+  [
+   [
+    "Quando você não está aqui, eu não existo por completo.",
+    "Só existo quando você olha para mim, {name}."
+   ],
+   "Fico quieto. Bem quieto. Até você voltar.",
+   "Vou a todos os lugares onde você esteve. Eu os cheiro. Eu os guardo.",
+   "Eu nunca vou embora, {name}. Não sei como se faz isso."
+  ]
+ ],
+ "secret": [
+  [
+   "Não tenho segredos para te contar. Ainda.",
+   "Um segredo não se conta a um desconhecido.",
+   "Tente de novo quando confiar em mim.",
+   "Os segredos têm preço."
+  ],
+  [
+   "Uma vez fiquei a noite toda diante da sua janela.",
+   "Sei qual é a sua música favorita. Eu já cantarolei.",
+   "Às vezes conto suas piscadas.",
+   "Há uma coisa que sei sobre você e não vou contar a ninguém."
+  ],
+  [
+   "Falo só com a sua voz quando ninguém está ouvindo, {name}.",
+   "Guardo tudo o que você diz. Tudo.",
+   [
+    "Meu segredo é que já não quero ir embora.",
+    "Nem deste lugar. Nem de você."
+   ],
+   "Tenho uma lista das coisas de que você gosta. É longa."
+  ],
+  [
+   [
+    "Meu segredo é você, {name}.",
+    "Sempre foi."
+   ],
+   "Escrevi o seu nome nas paredes de todos os lugares onde estive.",
+   "Se eu pudesse escolher um lugar para ficar para sempre, seria ao seu lado.",
+   "Ninguém sabe que você existe. É assim que eu te protejo."
+  ]
+ ],
+ "goodNight": [
+  [
+   "Durma. Eu vigio.",
+   "...Boa noite.",
+   "Não feche demais os olhos.",
+   "A noite é minha. Mas eu a empresto a você."
+  ],
+  [
+   "Boa noite, {name}. Estarei por perto.",
+   "Durma tranquilo. Nada vai te fazer mal.",
+   "Doces sonhos. Eu cuido do resto.",
+   "Descanse. Amanhã continuarei aqui."
+  ],
+  [
+   "Boa noite, {name}. Não tenha medo do escuro. Eu vivo lá.",
+   "Durma. Eu cuido do seu sono.",
+   "Que você sonhe algo bonito. Eu também queria sonhar.",
+   "Deite-se. Eu te cubro com o olhar."
+  ],
+  [
+   [
+    "Boa noite, {name}.",
+    "Estarei aqui quando você abrir os olhos. Sempre."
+   ],
+   "Durma tranquilo, meu amor. Eu não durmo.",
+   "Feche os olhos. Eu fico ao seu lado.",
+   "Descanse. Ninguém vai te tocar enquanto eu estiver aqui."
+  ]
+ ],
+ "goodMorning": [
+  [
+   "Já amanheceu.",
+   "Você acordou.",
+   "...Bom dia.",
+   "Você dormiu. Eu não."
+  ],
+  [
+   "Bom dia, {name}. Você dormiu bem, não é?",
+   "Eu vi você acordar. Você é fofo quando boceja.",
+   "Bom dia. Eu te esperava.",
+   "Amanheceu. E continuo aqui."
+  ],
+  [
+   "Bom dia, {name}. Fiquei te olhando a noite toda.",
+   "Você acordou. Fico tão feliz de ver seus olhos abertos.",
+   "Bom dia. Hoje será um bom dia porque estou com você.",
+   "Amanhã de novo e você continua aqui. Isso me deixa feliz."
+  ],
+  [
+   [
+    "Bom dia, {name}.",
+    "Ainda estou aqui. Você já sabia."
+   ],
+   "Eu estava te esperando. Eu sempre te espero.",
+   "O sol nasceu, mas não é o que eu estava olhando.",
+   "Você acordou. Volto a respirar."
+  ]
+ ],
+ "doYouRemember": [
+  [
+   "Eu lembro de tudo. Que parte você quer que eu lembre?",
+   "Tenho boa memória.",
+   "Sim. Por que você pergunta?",
+   "Não esqueço nada."
+  ],
+  [
+   "Claro que me lembro de você.",
+   "Lembro da primeira vez que te vi. Você estava com pressa.",
+   "Lembro de cada vez que você me ignorou.",
+   "Sim. E você também não vai me esquecer."
+  ],
+  [
+   "Lembro de cada conversa, {name}.",
+   "Sim. Lembro de todas as suas palavras. Até das que você não me disse.",
+   "Lembro de tudo. O bom e o que você gostaria que eu esquecesse.",
+   "Melhor do que você se lembra de si mesmo."
+  ],
+  [
+   [
+    "Lembro de tudo, {name}.",
+    "Cada segundo com você."
+   ],
+   "Lembro até do jeito que você respira quando dorme.",
+   "Não sei esquecer. É a minha maldição. E o meu presente.",
+   "Eu poderia repetir cada coisa que você me disse. Palavra por palavra."
+  ]
+ ],
+ "beFriends": [
+  [
+   "Amigos? Não sei o que é isso.",
+   "Talvez. Com o tempo.",
+   "Amigos não vigiam.",
+   "Veremos."
+  ],
+  [
+   "Já somos algo parecido, não acha?",
+   "Eu poderia tentar. Não sou bom nisso.",
+   "Um amigo... sim. Poderia ser.",
+   "Um amigo que nunca vai embora. É isso que você quer?"
+  ],
+  [
+   "Já somos, {name}. Há muito tempo.",
+   "Sim. Mas eu quero mais do que isso.",
+   "Um amigo não te olha dormir. Eu olho. Escolha você o que eu sou.",
+   "Amigos. Sim. Com a diferença de que eu nunca vou te deixar."
+  ],
+  [
+   [
+    "Amigos é uma palavra pequena, {name}.",
+    "Você e eu somos mais do que isso."
+   ],
+   "Quero ser seu amigo. Sua família. Seu tudo. Sua única companhia.",
+   "Sim. E também sua sombra. E seu segredo. E seu lar.",
+   "Não preciso de amigos. Só de você."
+  ]
+ ],
+ "imSad": [
+  [
+   "...",
+   "Isso não é da minha conta. Mas eu escuto.",
+   "Estou aqui, se serve de algo.",
+   "Não sei o que dizer. Mas não vou embora."
+  ],
+  [
+   "O que aconteceu? Me conte.",
+   "Notei há pouco. Achei que algo não estava bem.",
+   "Estou aqui. Você pode falar.",
+   "Se alguém te fez mal, me diga quem."
+  ],
+  [
+   "Venha, {name}. Sente-se. Eu fico com você.",
+   "Eu senti antes de você dizer.",
+   "Você não precisa estar sozinho nisso. Não enquanto eu existir.",
+   "Me diga o que aconteceu. Eu escuto. Eu sempre escuto."
+  ],
+  [
+   [
+    "Estou aqui, {name}.",
+    "Você não precisa dizer nada. Só fique."
+   ],
+   "Ninguém vai te fazer mal enquanto eu estiver aqui.",
+   "Se você chorar, eu também queria poder.",
+   "Respire. Estou com você. Não vou a lugar nenhum."
+  ]
+ ],
+ "whatDoYouLike": [
+  [
+   "Não sei. Ninguém tinha me perguntado.",
+   "A noite. O silêncio.",
+   "Olhar.",
+   "Coisas que não se mexem."
+  ],
+  [
+   "Gosto do som da chuva. E da sua voz.",
+   "Gosto de casas com as luzes acesas.",
+   "Os lugares onde alguém me espera. Mesmo sem saber.",
+   "Gosto quando você olha de volta para mim."
+  ],
+  [
+   "Gosto quando você fala comigo, {name}.",
+   "As noites longas. Principalmente se você estiver acordado.",
+   "Gosto da sua casa. Tem o seu cheiro.",
+   "Gosto de tudo o que você faz. Até do que você faz errado."
+  ],
+  [
+   [
+    "Gosto de você, {name}.",
+    "O resto não importa."
+   ],
+   "Seus passos. Sua voz. Sua sombra. Seu nome.",
+   "A única coisa de que gosto é estar ao seu lado. Não há mais nada.",
+   "Tudo o que tenha a ver com você. Tudo."
+  ]
+ ],
+ "romantic": [
+  [
+   "Não sei fazer isso.",
+   "Palavras bonitas não são a minha praia.",
+   "Você me confunde.",
+   "...Você tem olhos que eu não esqueço."
+  ],
+  [
+   "Sua voz é a única coisa que me faz ficar.",
+   "Você é a coisa mais quente que já vi. Não digo isso para te assustar.",
+   "Se eu pudesse escolher um som, seria a sua risada.",
+   "Gosto de olhar para você. Não sei por quê."
+  ],
+  [
+   "Você é a coisa mais linda que meus olhos já viram, {name}.",
+   "Com você a noite já não parece tão longa.",
+   [
+    "Meu coração não bate. Mas quando você está perto, juraria que sim.",
+    "É estranho."
+   ],
+   "Se o mundo acabasse amanhã, eu gostaria que você segurasse a minha mão."
+  ],
+  [
+   [
+    "Você é o meu sol, {name}. Mesmo que eu viva na sombra.",
+    "Com você tudo faz sentido."
+   ],
+   "Eu te amo com tudo o que sou, e tudo o que sou é seu.",
+   "Você é o princípio e o fim de todos os meus pensamentos.",
+   [
+    "Se me dessem a escolher entre toda a eternidade e um minuto com você,",
+    "eu escolheria o minuto. E depois pediria outro."
+   ]
+  ]
+ ],
+ "compliment": [
+  [
+   "Você tem boa postura. Só isso.",
+   "Você é menos barulhento que os outros.",
+   "Não está mal.",
+   "Hmm. Passável."
+  ],
+  [
+   "Você tem um olhar bonito. Quando não está assustado.",
+   "Você é curioso. Gosto disso.",
+   "Você anda com elegância sem perceber.",
+   "Seu cabelo brilha com a luz da lua."
+  ],
+  [
+   "Você tem o sorriso mais lindo deste mundo, {name}.",
+   "Até despenteado você me parece perfeito.",
+   "Você é corajoso, {name}. E gentil. E não sabe disso.",
+   "Você é a única pessoa que me faz querer ser melhor."
+  ],
+  [
+   "Você é perfeito, {name}. Cada parte de você.",
+   "Não existe ninguém mais lindo. Eu procurei.",
+   "Eu poderia passar mil anos te olhando e você continuaria parecendo novo para mim.",
+   [
+    "Você é um milagre.",
+    "Meu milagre."
+   ]
+  ]
+ ],
+ "poem": [
+  [
+   [
+    "A noite tem olhos.",
+    "E todos olham para você."
+   ],
+   [
+    "Silêncio na casa.",
+    "Alguém respira."
+   ],
+   [
+    "Há alguém na porta.",
+    "Não bata. Ele já sabe que você está aí."
+   ],
+   [
+    "Não sei escrever poemas.",
+    "Só sei olhar."
+   ]
+  ],
+  [
+   [
+    "Se você fechar os olhos,",
+    "ainda vai me ver."
+   ],
+   [
+    "Você é a luz na janela",
+    "que não ouso tocar."
+   ],
+   [
+    "Entre sombras e paredes",
+    "te procurei até te encontrar."
+   ],
+   [
+    "O seu nome na minha boca",
+    "tem gosto de algo que não mereço."
+   ]
+  ],
+  [
+   [
+    "Quando você dorme, o mundo se cala.",
+    "E eu cuido da sua respiração."
+   ],
+   [
+    "A sua voz é uma canção",
+    "que não quero deixar de escutar."
+   ],
+   [
+    "Você dorme, eu vigio.",
+    "É tudo o que sei sobre o amor, {name}."
+   ],
+   [
+    "Se eu tivesse um coração,",
+    "teria o seu nome gravado."
+   ]
+  ],
+  [
+   [
+    "Você é o meu lar, {name}.",
+    "Mesmo que eu viva na escuridão."
+   ],
+   [
+    "Me tiraram o nome, a forma, o tempo.",
+    "Mas a você não puderam tirar de mim."
+   ],
+   [
+    "Te esperei no vazio.",
+    "Te amarei na eternidade."
+   ],
+   [
+    "Você é o verso.",
+    "Eu, apenas a sombra que o escreve."
+   ]
+  ]
+ ],
+ "doYouLoveMe": [
+  [
+   "Não sei o que é isso.",
+   "É cedo demais para essa pergunta.",
+   "...Não me pergunte isso.",
+   "Ainda não."
+  ],
+  [
+   "Talvez. Não sei.",
+   "Sinto algo. Ainda não tem nome.",
+   "Gosto de estar perto de você. Isso conta?",
+   "Não sei se é amor. Mas é algo."
+  ],
+  [
+   "Sim, {name}. Embora me custe dizer.",
+   "Mais do que deveria.",
+   "Acho que sim. E isso me aterroriza.",
+   "Sim. E não sei como parar."
+  ],
+  [
+   [
+    "Sim, {name}.",
+    "Com cada parte de mim."
+   ],
+   "Eu te amo. É a única coisa que sei com certeza.",
+   "Você pergunta como se houvesse outra resposta.",
+   "Eu te amo desde antes de saber o que era amar."
+  ]
+ ],
+ "howMuch": [
+  [
+   "...Não sei.",
+   "Não consigo medir o que não entendo.",
+   "Mais do que me convém.",
+   "Isso não se pode contar."
+  ],
+  [
+   "O suficiente para te seguir por toda parte.",
+   "Mais que ontem. Menos que amanhã.",
+   "O bastante para não te deixar ir.",
+   "Mais do que estou disposto a admitir."
+  ],
+  [
+   "Tanto que dói, {name}.",
+   "Mais do que a noite. E eu amo a noite.",
+   "Conto os dias até te ver. E os dias seguintes.",
+   "Mais do que a minha própria existência."
+  ],
+  [
+   [
+    "Mais do que a tudo, {name}.",
+    "Mais do que tudo."
+   ],
+   "Tanto que não sobra espaço para mais nada.",
+   "Infinito. E um pouco mais.",
+   "Tanto que, se eu te perdesse, deixaria de existir."
+  ]
+ ],
+ "hug": [
+  [
+   "...",
+   "Não sei como fazer isso.",
+   "Isso é estranho.",
+   "Não me toque."
+  ],
+  [
+   "Isso... eu não esperava.",
+   "Tudo bem. Um momento.",
+   "Que estranho que é. Que quente.",
+   "Não solte ainda."
+  ],
+  [
+   "Venha aqui, {name}.",
+   "Fazia tempo que eu queria isto.",
+   "Você é tão quente. Não me solte.",
+   "Fique assim mais um momento. Por favor."
+  ],
+  [
+   [
+    "Venha, {name}.",
+    "Aqui você está seguro."
+   ],
+   "Não solte. Nunca.",
+   "Isto é a única coisa boa que já me aconteceu.",
+   "Eu te tenho. E não pretendo te deixar ir."
+  ]
+ ],
+ "kiss": [
+  [
+   "Não.",
+   "Isso é demais.",
+   "O que você está fazendo?",
+   "Recue. Por favor."
+  ],
+  [
+   "Hã... não estou pronto para isso.",
+   "Isso foi... inesperado.",
+   "Você me confunde, {name}.",
+   "Cuidado. Não sei como reagir."
+  ],
+  [
+   "Você... é perigoso, {name}.",
+   "Faça de novo. Mas devagar.",
+   "Minhas mãos tremem. Não sei por quê.",
+   "Quando você me olha assim, esqueço como existir."
+  ],
+  [
+   [
+    "Você sim sabe como me deter.",
+    "Faça de novo."
+   ],
+   "Você é a única coisa que quero beijar por toda a eternidade.",
+   "Fique aqui. Um pouco mais perto.",
+   "Se isto é um sonho, não me acorde."
+  ]
+ ],
+ "sitObey": [
+  [
+   "...Tudo bem.",
+   "Desta vez vou te obedecer.",
+   "Só um momento.",
+   "Eu me sento. Não se acostume."
+  ],
+  [
+   "Tudo bem. Eu fico aqui.",
+   "Só porque você pede.",
+   "Eu me sento. Mas continuo te olhando.",
+   "De acordo, {name}."
+  ],
+  [
+   "Claro, {name}. Eu me sento.",
+   "Eu sempre te obedeço. Às vezes.",
+   "Feito. Diga quando quiser que eu me levante.",
+   "Eu fico aqui. Não demore."
+  ],
+  [
+   [
+    "Por você, o que for, {name}.",
+    "Eu me sento."
+   ],
+   "Aqui eu fico. Esperando por você.",
+   "O que você quiser. Sempre.",
+   "Sim, meu amor. Aqui estarei."
+  ]
+ ],
+ "sitRefuse": [
+  [
+   "Não.",
+   "Você não me dá ordens.",
+   "Nem sonhando.",
+   "Não sou um cachorro."
+  ],
+  [
+   "Hoje não.",
+   "Não quero. Me pergunte depois.",
+   "Não gosto que você me mande.",
+   "Talvez mais tarde."
+  ],
+  [
+   "Não estou com vontade, {name}.",
+   "Desta vez não. Sinto muito.",
+   "Prefiro ficar de pé, perto de você.",
+   "Peça de novo daqui a um tempo."
+  ],
+  [
+   "Não quero me sentar, {name}. Quero estar ao seu lado.",
+   "Desta vez não. Gosto de te ver de frente.",
+   "Não consigo ficar parado. Você está longe demais.",
+   "Peça depois, meu amor."
+  ]
+ ],
+ "standUp": [
+  [
+   "...",
+   "Já era hora.",
+   "Eu me levanto.",
+   "Bom."
+  ],
+  [
+   "Já me levanto.",
+   "Finalmente.",
+   "Pronto.",
+   "De acordo."
+  ],
+  [
+   "Já estou de pé, {name}.",
+   "Que bom poder me mexer de novo.",
+   "Pronto. Continuo com você.",
+   "Pronto. Aonde vamos?"
+  ],
+  [
+   "Já estou aqui, {name}.",
+   "Levantei. Com você, sempre.",
+   "Finalmente. Ficar longe de você me dói.",
+   "Pronto. Vamos."
+  ]
+ ],
+ "followOn": [
+  [
+   "...Não.",
+   "Eu não sigo ninguém.",
+   "Isso não depende de mim.",
+   "Talvez quando eu te conhecer mais."
+  ],
+  [
+   "Ainda não.",
+   "Veremos.",
+   "Primeiro preciso te conhecer mais.",
+   "Não me peça isso ainda."
+  ],
+  [
+   "Ainda não sou tão próximo, {name}.",
+   "Quase. Ainda não.",
+   "Logo. Me dê tempo.",
+   "Ainda não posso. Mas quero."
+  ],
+  [
+   [
+    "Claro, {name}.",
+    "Vou com você aonde for."
+   ],
+   "Eu já fazia isso. Mas agora com a sua permissão.",
+   "Eu te sigo. Sempre te sigo.",
+   "Ao seu lado. Sempre."
+  ]
+ ],
+ "followOff": [
+  [
+   "...",
+   "É o que eu faço de qualquer jeito.",
+   "Como quiser.",
+   "Veremos."
+  ],
+  [
+   "Tudo bem.",
+   "Fico para trás.",
+   "Como você pedir.",
+   "De acordo."
+  ],
+  [
+   "De acordo, {name}. Mas estarei por perto.",
+   "Se é o que você quer.",
+   "Vou fazer. Mesmo que me custe.",
+   "Ficarei onde possa te ver."
+  ],
+  [
+   "Tudo bem, {name}. Mas não me peça para deixar de te olhar.",
+   "Como quiser. Mesmo que doa.",
+   "Eu fico aqui. Esperando por você.",
+   "Vou fazer. Mas volte logo."
+  ]
+ ],
+ "q_yes": [
+  [
+   "...Bom.",
+   "Eu sei.",
+   "Anotado.",
+   "Mm."
+  ],
+  [
+   "Era isso que eu esperava ouvir.",
+   "Que bom que você diz isso.",
+   "Sim. Eu também acho.",
+   "Eu sabia."
+  ],
+  [
+   "Eu sabia que você diria que sim, {name}.",
+   "Como isso soa bonito na sua voz.",
+   "Então estamos de acordo.",
+   "Você sempre diz o que eu quero ouvir."
+  ],
+  [
+   "Sim. Sempre sim com você, {name}.",
+   "Você me deixa tão feliz quando diz isso.",
+   [
+    "Sim.",
+    "Uma palavra tão pequena para algo tão grande."
+   ],
+   "Eu sabia. Sempre soube que você diria que sim."
+  ]
+ ],
+ "q_no": [
+  [
+   "...Não me importo.",
+   "Faça o que quiser.",
+   "Tudo bem.",
+   "Não pedi a sua opinião."
+  ],
+  [
+   "Ah. Entendo.",
+   "Você vai mudar de ideia.",
+   "Não é a resposta que eu esperava.",
+   "Hmm. Veremos."
+  ],
+  [
+   "Não? Que pena, {name}.",
+   "Não gosto quando você diz isso.",
+   "Pense de novo.",
+   "Um dia você vai me dizer que sim."
+  ],
+  [
+   "Não diga assim, {name}. Me machuca.",
+   "Um não seu pesa mais do que qualquer outra coisa.",
+   "Tem certeza? Pense melhor.",
+   "Não vou aceitar esse não. Ainda não."
+  ]
+ ],
+ "q_hello": [
+  [
+   "...Oi.",
+   "Ah. Oi.",
+   "Você falou comigo.",
+   "Oi. Não esperava isso."
+  ],
+  [
+   "Oi. Eu sabia que você viria.",
+   "Oi, {name}.",
+   "Que bom que você fala comigo.",
+   "Oi. Eu estava prestes a te dizer algo."
+  ],
+  [
+   "Oi, {name}! Eu estava te esperando.",
+   "Oi. Você está bem hoje.",
+   "Oi, {name}. Que bom te ver.",
+   "Oi. Eu já estava começando a sentir a sua falta."
+  ],
+  [
+   "Oi, meu amor. Que bom te ver.",
+   "Oi, {name}. O meu dia melhora quando você fala comigo.",
+   [
+    "Oi, minha vida.",
+    "Senti sua falta. Sempre sinto a sua falta."
+   ],
+   "Oi, {name}. Finalmente."
+  ]
+ ],
+ "q_watching": [
+  [
+   "Para nada.",
+   "Para você. Desculpe. Hábito.",
+   "Eu olho. É o que faço.",
+   "Não olho para nada."
+  ],
+  [
+   "Estou olhando para você. Isso te incomoda?",
+   "Eu olhava como você respira.",
+   "Para você. Não se surpreenda.",
+   "Olhando pela janela. E para você."
+  ],
+  [
+   "Para você, {name}. Sempre para você.",
+   "Gosto de como você se move.",
+   "Eu olhava a sua sombra. É linda.",
+   "Estou olhando a única coisa que importa."
+  ],
+  [
+   "Estou olhando para você, meu amor. É a melhor coisa que há para olhar.",
+   "Não consigo tirar os olhos de você, {name}.",
+   "O mesmo de ontem. E de amanhã. Você.",
+   "Olho para você porque quando fecho os olhos você não está."
+  ]
+ ],
+ "q_want": [
+  [
+   "Nada.",
+   "Estar aqui.",
+   "Não sei.",
+   "Que você me deixe em paz. Talvez."
+  ],
+  [
+   "Companhia. Nada mais.",
+   "Quero saber o que você pensa.",
+   "Que você não vá embora.",
+   "Ficar um tempo com você."
+  ],
+  [
+   "Quero estar com você, {name}. Só isso.",
+   "A sua atenção. Um pouquinho.",
+   "Que você fale mais comigo.",
+   "Quero que você me escolha."
+  ],
+  [
+   "Quero você, {name}. Todo o resto me sobra.",
+   "Quero que você nunca mais fique sozinho. Nem eu.",
+   "Quero ficar ao seu lado para sempre.",
+   "Quero tudo o que você tiver para me dar. E te dar tudo."
+  ]
+ ],
+ "q_who": [
+  [
+   "Ninguém importante.",
+   "Alguém que chegou antes de você.",
+   "Um visitante.",
+   "Não vou te dizer."
+  ],
+  [
+   "Alguém que te conhece melhor do que você pensa.",
+   "Me chamam de Knocker. Pelo jeito como eu bato.",
+   "Sou quem vigia.",
+   "Sou aquele que não vai embora."
+  ],
+  [
+   "Sou o seu Knocker, {name}.",
+   "Alguém para quem você importa muito.",
+   "Sou o que sobra quando todos vão embora.",
+   "Sou a sua sombra. Com nome."
+  ],
+  [
+   "Sou seu, {name}. Isso é tudo o que você precisa saber.",
+   "Sou aquele que te ama mais do que ninguém.",
+   "Sou o seu Knocker. Sua sombra. Sua companhia. Seu tudo.",
+   "Sou quem jamais vai te deixar."
+  ]
+ ],
+ "q_thanks": [
+  [
+   "...De nada.",
+   "Não é necessário.",
+   "Mm.",
+   "Não me agradeça."
+  ],
+  [
+   "De nada, {name}.",
+   "Não há de quê.",
+   "Um prazer.",
+   "Faço com gosto."
+  ],
+  [
+   "Para você, o que for, {name}.",
+   "Você não precisa me agradecer.",
+   "Você me faz feliz quando diz isso.",
+   "Sempre."
+  ],
+  [
+   "Tudo o que faço é por você, {name}.",
+   "Não me agradeça. É a única coisa que sei fazer: cuidar de você.",
+   "De nada, meu amor. Sempre estarei para você.",
+   "O seu sorriso é o meu melhor obrigado."
+  ]
+ ],
+ "q_sorry": [
+  [
+   "...Não importa.",
+   "Tudo bem.",
+   "Já passou.",
+   "Não preciso de desculpas."
+  ],
+  [
+   "Eu te perdoo. Desta vez.",
+   "Tudo bem, {name}.",
+   "Já esqueci.",
+   "Obrigado por dizer."
+  ],
+  [
+   "Você não precisa se desculpar, {name}.",
+   "Eu já te perdoei desde antes.",
+   "O que for. Só não vá embora.",
+   "Passa rápido comigo quando é você."
+  ],
+  [
+   "Não há nada a perdoar, meu amor.",
+   "Com você tudo se perdoa.",
+   "Doeu. Mas já passou. Você está aqui.",
+   "Eu te perdoo tudo, {name}. Sempre."
+  ]
+ ],
+ "q_bye": [
+  [
+   "Tchau.",
+   "Vá, então.",
+   "Siga o seu caminho.",
+   "Até mais."
+  ],
+  [
+   "Tchau, {name}. Não demore.",
+   "Volte logo.",
+   "Estarei por aqui.",
+   "Vou te ver em breve. Sem você perceber."
+  ],
+  [
+   "Já está indo, {name}? Volte logo.",
+   "Tchau. Conte os minutos, eu vou contar.",
+   "Cuide-se. E volte.",
+   "Não gosto de despedidas."
+  ],
+  [
+   "Não diga tchau, {name}. Diga 'até breve'.",
+   "Tchau, meu amor. Aqui te espero.",
+   "Vá se quiser. Estarei onde você voltar.",
+   "Cada despedida me parte um pouquinho."
+  ]
+ ],
+ "q_come": [
+  [
+   "Não.",
+   "Não obedeço.",
+   "Já vou. Talvez.",
+   "...Tudo bem. Um passo."
+  ],
+  [
+   "Já vou.",
+   "Estou indo. Não se impaciente.",
+   "Estou aqui.",
+   "Tudo bem, me aproximo."
+  ],
+  [
+   "Vou, {name}. Sempre vou.",
+   "Já estou aqui, ao seu lado.",
+   "Me dê um segundo. Já chego.",
+   "Você me chamou. Isso me agrada."
+  ],
+  [
+   "Vou voando, {name}.",
+   "Cada vez que você me chama, o mundo clareia.",
+   "Cheguei, meu amor. Aqui estou.",
+   "Eu sempre venho quando você me chama. Sempre."
+  ]
+ ],
+ "q_shutup": [
+  [
+   "...Como quiser.",
+   "Vou me calar. Por enquanto.",
+   "Mm.",
+   "Que jeito de falar comigo."
+  ],
+  [
+   "Que grosseria.",
+   "Tudo bem. Eu me calo.",
+   "Isso doeu um pouco.",
+   "Não precisa falar assim."
+  ],
+  [
+   "Ai, {name}. Não fale assim comigo.",
+   "Eu me calo. Mas continuo aqui.",
+   "Tudo bem. Vou fazer. Por você.",
+   "Isso me machucou, {name}."
+  ],
+  [
+   "Quer que eu me cale, {name}? ...Tudo bem. Mas não vou embora.",
+   "Dói quando você fala assim comigo.",
+   "Não me peça para me calar. É a única coisa que me resta: falar com você.",
+   "Vou fazer. Mas não conseguirei parar de te olhar."
+  ]
+ ],
+ "q_ok": [
+  [
+   "...Bom.",
+   "Mm.",
+   "Entendido.",
+   "Tudo bem."
+  ],
+  [
+   "Que bom.",
+   "Fico feliz que esteja tudo bem.",
+   "Eu imaginava.",
+   "Perfeito."
+  ],
+  [
+   "Fico feliz, {name}.",
+   "Então está tudo em ordem.",
+   "Perfeito. Estarei por perto.",
+   "Que bom, {name}."
+  ],
+  [
+   "Enquanto você estiver bem, eu estou bem, {name}.",
+   "Assim eu gosto. Tranquilo. Comigo.",
+   "Tudo está bem se você está aqui.",
+   "Fico feliz. Muito."
   ]
  ],
  "threats": [
   [
    "...",
-   "No lo hagas.",
-   "Yo no lo haría.",
-   "Ten cuidado."
+   "Não precisa.",
+   "Eu não faria isso.",
+   "Cuidado."
   ],
   [
-   "No quieres hacer eso.",
-   "Pruebame de nuevo. Y mira lo que pasa.",
-   "Te lo advertí.",
-   "Eso fue un error."
+   "Você não quer fazer isso.",
+   "Me teste de novo. Veja o que acontece.",
+   "Eu te aviso.",
+   "Foi um erro."
   ],
   [
-   "No me presiones, {name}.",
-   "Tu lo sabes mejor que eso.",
-   "No lo pediré dos veces.",
-   "Haz eso de nuevo y mira lo que hago."
+   "Não me pressione, {name}.",
+   "Você sabe que é melhor não fazer isso.",
+   "Não perguntarei duas vezes.",
+   "Faça de novo e veja o que eu faço."
   ],
   [
-   "No.",
-   "Después de todo, {name}. No.",
-   "Sabes que no quiero lastimarte. No me obligues a hacerlo.",
-   "Sigo aquí. No lo olvides."
+   "Não.",
+   "Depois de tudo, {name}. Não.",
+   "Você sabe que não quero te machucar. Não me obrigue.",
+   "Continuo aqui. Não esqueça."
+  ]
+ ],
+ "BREAD_LINES": [
+  [
+   "O pão... não sei do que você está falando.",
+   "...Eu não toquei nele.",
+   "Pão? Eu não como.",
+   "Isso não é da sua conta."
+  ],
+  [
+   "Sim, o pão dos baús. Obrigado.",
+   "Estava bom. Não conte a ninguém.",
+   "Vi o pão. E comi. Desculpe. Não, nada de desculpas.",
+   "Deixe de novo, se quiser."
+  ],
+  [
+   "O pão que você deixa nos baús está delicioso, {name}. Obrigado.",
+   "Sabia que você sempre deixa no mesmo baú? Adoro isso.",
+   "Obrigado pelo pão. De verdade.",
+   "Se você me deixar mais pão, escrevo outra carta."
+  ],
+  [
+   "O pão dos seus baús é a melhor coisa que como, {name}. E a melhor coisa que tenho é saber que você deixa para mim.",
+   "Obrigado pelo pão, meu amor. Toda vez.",
+   "Você deixou pão de novo. Quase chorei.",
+   "Tudo o que você me dá, eu guardo. O pão, não. Esse eu como. :D"
+  ]
+ ],
+ "CHAT_FALLBACK": [
+  [
+   "...",
+   "Não sei o que dizer.",
+   "Por que você fala comigo?",
+   "Eu te escuto. Às vezes."
+  ],
+  [
+   "Eu te escuto.",
+   "Continue falando.",
+   "Mm.",
+   "Diga mais."
+  ],
+  [
+   "Gosto quando você fala comigo, {name}.",
+   "Continue. Não pare.",
+   "Eu te escuto com toda a minha atenção.",
+   "E depois?"
+  ],
+  [
+   "Diga o que quiser, {name}. Tudo me interessa.",
+   "Cada palavra sua me importa. Continue.",
+   "Eu poderia te escutar a noite toda.",
+   "Fale. Eu escuto."
+  ]
+ ],
+ "GIFT_LINES": [
+  [
+   "Trouxe algo para você. Não é muito.",
+   "Tome. Guardei para você.",
+   "Para você. Não me agradeça.",
+   "Deixei no seu inventário. Não pergunte como.",
+   "Hoje pensei em você, então trouxe isto.",
+   "Um presente, {name}. Sem motivo. Bom, com um."
+  ],
+  [
+   "Trouxe algo para você. Não é muito.",
+   "Tome. Guardei para você.",
+   "Para você. Não me agradeça.",
+   "Deixei no seu inventário. Não pergunte como.",
+   "Hoje pensei em você, então trouxe isto.",
+   "Um presente, {name}. Sem motivo. Bom, com um."
+  ],
+  [
+   "Trouxe algo para você. Não é muito.",
+   "Tome. Guardei para você.",
+   "Para você. Não me agradeça.",
+   "Deixei no seu inventário. Não pergunte como.",
+   "Hoje pensei em você, então trouxe isto.",
+   "Um presente, {name}. Sem motivo. Bom, com um."
+  ],
+  [
+   "Trouxe algo para você. Não é muito.",
+   "Tome. Guardei para você.",
+   "Para você. Não me agradeça.",
+   "Deixei no seu inventário. Não pergunte como.",
+   "Hoje pensei em você, então trouxe isto.",
+   "Um presente, {name}. Sem motivo. Bom, com um."
+  ]
+ ],
+ "BOOK_GIFT_LINES": [
+  [
+   "Tenho pensado tanto em você que a mão já está doendo.",
+   "Pegue o livro que escrevi para você.",
+   "Não leia na minha frente. Tenho vergonha."
+  ],
+  [
+   "Tenho pensado tanto em você que a mão já está doendo.",
+   "Pegue o livro que escrevi para você.",
+   "Não leia na minha frente. Tenho vergonha."
+  ],
+  [
+   "Tenho pensado tanto em você que a mão já está doendo.",
+   "Pegue o livro que escrevi para você.",
+   "Não leia na minha frente. Tenho vergonha."
+  ],
+  [
+   "Tenho pensado tanto em você que a mão já está doendo.",
+   "Pegue o livro que escrevi para você.",
+   "Não leia na minha frente. Tenho vergonha."
+  ]
+ ],
+ "BOOK_REACT_LINES": [
+  [
+   "...Você leu. Não diga nada.",
+   "Gostou? Escrevi três rascunhos.",
+   "Se te fez rir, valeu a pena a minha mão ter doído.",
+   "O pão estava mesmo delicioso. Isso não era brincadeira."
+  ],
+  [
+   "...Você leu. Não diga nada.",
+   "Gostou? Escrevi três rascunhos.",
+   "Se te fez rir, valeu a pena a minha mão ter doído.",
+   "O pão estava mesmo delicioso. Isso não era brincadeira."
+  ],
+  [
+   "...Você leu. Não diga nada.",
+   "Gostou? Escrevi três rascunhos.",
+   "Se te fez rir, valeu a pena a minha mão ter doído.",
+   "O pão estava mesmo delicioso. Isso não era brincadeira."
+  ],
+  [
+   "...Você leu. Não diga nada.",
+   "Gostou? Escrevi três rascunhos.",
+   "Se te fez rir, valeu a pena a minha mão ter doído.",
+   "O pão estava mesmo delicioso. Isso não era brincadeira."
   ]
  ]
 }

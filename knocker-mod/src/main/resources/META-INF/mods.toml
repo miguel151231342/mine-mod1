@@ -3,7 +3,7 @@ loaderVersion="[47,)"
 license="Todos os direitos do autor original do addon"
 [[mods]]
 modId="knocker"
-version="1.0.0"
+version="2.0.0"
 displayName="The Obsessed Knocker"
 logoFile="logo.png"
 description="Conversao para Java do addon The Obsessed Knocker"

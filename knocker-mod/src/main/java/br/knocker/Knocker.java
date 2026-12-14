@@ -1,6 +1,9 @@
 package br.knocker;
 
 import net.minecraft.core.BlockPos;
+import net.minecraft.network.syncher.EntityDataAccessor;
+import net.minecraft.network.syncher.EntityDataSerializers;
+import net.minecraft.network.syncher.SynchedEntityData;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.sounds.SoundEvent;
 import net.minecraft.tags.DamageTypeTags;
@@ -36,6 +39,29 @@ public class Knocker extends Monster implements GeoEntity {
     private static final RawAnimation KNOCK = RawAnimation.begin().thenPlay("animation.knocker.knock");
     private final AnimatableInstanceCache cache = GeckoLibUtil.createInstanceCache(this);
     boolean summoned;
+    private static final EntityDataAccessor<Boolean> SITTING = SynchedEntityData.defineId(Knocker.class, EntityDataSerializers.BOOLEAN);
+    private static final RawAnimation SIT = RawAnimation.begin().thenLoop("animation.knocker.sit");
+    private int sitTicks;
+
+    public boolean isSitting() { return entityData.get(SITTING); }
+
+    public void setSitting(boolean sitting) {
+        entityData.set(SITTING, sitting);
+        sitTicks = sitting ? 2400 : 0;
+        if (sitting) {
+            getNavigation().stop();
+            setTarget(null);
+        }
+    }
+
+    @Override
+    protected void defineSynchedData() {
+        super.defineSynchedData();
+        entityData.define(SITTING, false);
+    }
+
+    @Override
+    public boolean isImmobile() { return super.isImmobile() || isSitting(); }
     private int angerTicks;
 
     public Knocker(EntityType<? extends Knocker> type, Level level) {
@@ -73,6 +99,8 @@ public class Knocker extends Monster implements GeoEntity {
     public void aiStep() {
         super.aiStep();
         if (level().isClientSide) return;
+        if (sitTicks > 0 && --sitTicks == 0) setSitting(false);
+        if (tickCount % 100 == 0 && level().getNearestPlayer(this, 16) instanceof ServerPlayer owner) Dialogue.book(owner);
         if (!summoned && level().isDay() && level().dimension() == Level.OVERWORLD && tickCount > 100) {
             discard();
             return;
@@ -91,6 +119,7 @@ public class Knocker extends Monster implements GeoEntity {
         if (Dialogue.pacifist(p)) {
             Dialogue.speak(p, "threats");
         } else {
+            setSitting(false);
             setTarget(p);
             angerTicks = 200;
             playSound(KnockerMod.SCARE.get(), 2f, 1f);
@@ -126,7 +155,7 @@ public class Knocker extends Monster implements GeoEntity {
     @Override
     public void registerControllers(AnimatableManager.ControllerRegistrar controllers) {
         controllers.add(new AnimationController<>(this, "move", 5,
-                state -> state.setAndContinue(state.isMoving() ? WALK : IDLE)));
+                state -> state.setAndContinue(isSitting() ? SIT : state.isMoving() ? WALK : IDLE)));
         controllers.add(new AnimationController<>(this, "action", 3, state -> PlayState.STOP)
                 .triggerableAnim("knock", KNOCK));
     }
@@ -145,12 +174,12 @@ public class Knocker extends Monster implements GeoEntity {
         @Override
         public boolean canUse() {
             player = level().getNearestPlayer(Knocker.this, 64);
-            return player != null && !player.isSpectator() && distanceTo(player) > distance() + 3;
+            return player != null && !isSitting() && !Dialogue.data(player).getBoolean("knockerNoFollow") && !player.isSpectator() && distanceTo(player) > distance() + 3;
         }
 
         @Override
         public boolean canContinueToUse() {
-            return player.isAlive() && distanceTo(player) > distance() && distanceTo(player) < 72;
+            return player.isAlive() && !isSitting() && !Dialogue.data(player).getBoolean("knockerNoFollow") && distanceTo(player) > distance() && distanceTo(player) < 72;
         }
 
         @Override

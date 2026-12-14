@@ -385,6 +385,56 @@
      }
     }
    }
+  },
+  "animation.knocker.sit": {
+   "loop": true,
+   "bones": {
+    "body": {
+     "position": [
+      0,
+      -12,
+      0
+     ]
+    },
+    "rightArm": {
+     "rotation": [
+      -392.6212,
+      -12.1991,
+      -21.9906
+     ]
+    },
+    "leftArm": {
+     "rotation": [
+      -40.0015,
+      21.4691,
+      13.1243
+     ]
+    },
+    "rightLeg": {
+     "rotation": [
+      -90,
+      17.5,
+      0
+     ],
+     "position": [
+      0,
+      -11,
+      -2
+     ]
+    },
+    "leftLeg": {
+     "rotation": [
+      -90,
+      -25,
+      0
+     ],
+     "position": [
+      0,
+      -11,
+      -2
+     ]
+    }
+   }
   }
  }
 }

@@ -16,6 +16,7 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.levelgen.Heightmap;
 import net.minecraftforge.event.RegisterCommandsEvent;
+import net.minecraftforge.event.ServerChatEvent;
 import net.minecraftforge.event.TickEvent;
 import net.minecraftforge.event.entity.player.PlayerEvent;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
@@ -30,19 +31,33 @@ public class Events {
                         .executes(c -> { Dialogue.menu(c.getSource().getPlayerOrException(), IntegerArgumentType.getInteger(c, "page")); return 1; })))
                 .then(Commands.literal("say").then(Commands.argument("category", StringArgumentType.word())
                         .executes(c -> { Dialogue.say(c.getSource().getPlayerOrException(), StringArgumentType.getString(c, "category")); return 1; })))
+                .then(Commands.literal("order").then(Commands.argument("order", StringArgumentType.word())
+                        .executes(c -> {
+                            ServerPlayer p = c.getSource().getPlayerOrException();
+                            String o = StringArgumentType.getString(c, "order");
+                            if (o.equals("gift")) Dialogue.gift(p); else Dialogue.order(p, o);
+                            return 1;
+                        })))
                 .then(Commands.literal("bond").executes(c -> {
                     ServerPlayer p = c.getSource().getPlayerOrException();
-                    p.sendSystemMessage(Component.literal("§8[ The Knocker ] §7Vínculo: " + Dialogue.bond(p) + "/500"));
+                    p.sendSystemMessage(Component.literal("§8[ Knocker ] §7Vínculo: " + Dialogue.bond(p) + "/500"));
                     return 1;
                 }))
                 .then(Commands.literal("pacifist").executes(c -> {
                     ServerPlayer p = c.getSource().getPlayerOrException();
                     boolean on = !Dialogue.pacifist(p);
                     Dialogue.data(p).putBoolean("knockerPacifist", on);
-                    p.sendSystemMessage(Component.literal(on ? "§8[ The Knocker ] §7Combate desactivado. Solo te amenazará."
-                            : "§8[ The Knocker ] §cCombate activado."));
+                    p.sendSystemMessage(Component.literal(on ? "§8[ Knocker ] §7Combate desativado. Ele só vai ameaçar."
+                            : "§8[ Knocker ] §cCombate ativado."));
                     return 1;
                 })));
+    }
+
+    @SubscribeEvent
+    public static void chat(ServerChatEvent e) {
+        ServerPlayer p = e.getPlayer();
+        String text = e.getRawText();
+        p.server.execute(() -> Dialogue.chat(p, text));
     }
 
     @SubscribeEvent

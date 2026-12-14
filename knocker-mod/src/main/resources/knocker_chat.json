@@ -1,0 +1,327 @@
+[
+ [
+  "\\b(senta|sente se|sentese|senta ai|senta aqui|toma assento|sentar se)\\b",
+  "!sit",
+  false
+ ],
+ [
+  "\\b(levanta|levante se|levanta te|fica de pe|fique de pe|pode se levantar|pode levantar)\\b",
+  "!stand",
+  false
+ ],
+ [
+  "\\b(para de me seguir|pare de me seguir|nao me siga|nao me segue|chega de me seguir)\\b",
+  "!unfollow",
+  false
+ ],
+ [
+  "\\b(me siga|me segue|siga me|segue me|pode me seguir|me acompanhe|acompanha me|vem comigo|venha comigo)\\b",
+  "!follow",
+  false
+ ],
+ [
+  "\\b(onde voce fica de dia|onde voce esta de dia|onde voce se esconde|onde se esconde|durante o dia)\\b",
+  "whereDay",
+  false
+ ],
+ [
+  "\\b(me encontre|me encontra|encontre me|encontra me|onde voce esta|onde esta voce|vem me buscar|venha me buscar)\\b",
+  "findMe",
+  true
+ ],
+ [
+  "\\b(ajuda|socorro|me ajude|me ajuda|ajude me|me salve|me salva|salve me|auxilio)\\b",
+  "help",
+  true
+ ],
+ [
+  "\\b(nao tenho medo de voce|nao tenho medo|nao me da medo|nao me assusta|voce nao me assusta)\\b",
+  "notScared",
+  false
+ ],
+ [
+  "\\b(voce me da medo|voce me assusta|estou com medo|to com medo|tenho medo|me assusta|me da medo)\\b",
+  "youScareMe",
+  false
+ ],
+ [
+  "\\b(nao sou seu|nao sou sua|nao sou teu|nao sou tua|voce nao e meu|nao te pertenco|nao sou de voce)\\b",
+  "notYours",
+  false
+ ],
+ [
+  "\\b(para de me olhar|pare de me olhar|para de me vigiar|pare de me vigiar|para de me observar|pare de me observar|chega de me olhar)\\b",
+  "stopWatching",
+  false
+ ],
+ [
+  "\\b(nao va embora|nao vai embora|nao me deixe|nao me deixa|nao me abandone|fica comigo|fique comigo|fica|fique)\\b",
+  "stayWithMe",
+  false
+ ],
+ [
+  "\\b(vai embora|va embora|sai daqui|saia daqui|me deixa em paz|me deixe em paz|afasta te de mim|afaste se de mim)\\b",
+  "goAway",
+  false
+ ],
+ [
+  "\\b(por favor vai embora|por favor va embora|por favor me deixa|por favor me deixe|por favor sai)\\b",
+  "pleaseLeave",
+  false
+ ],
+ [
+  "\\b(voce esta me seguindo|esta me seguindo|me seguindo|por que me segue|por que voce me segue)\\b",
+  "areYouFollowing",
+  false
+ ],
+ [
+  "\\b(voce esta me olhando|esta me olhando|voce esta me observando|esta me observando|voce esta me vigiando|esta me vigiando|voce me vigia|me vigia)\\b",
+  "areYouWatching",
+  false
+ ],
+ [
+  "\\b(o que voce olha|o que olha|o que voce esta olhando|o que esta olhando|o que voce observa|o que observa|o que voce esta observando)\\b",
+  "q_watching",
+  false
+ ],
+ [
+  "\\b(o que voce quer|o que quer|o que voce procura|o que procura|o que faz aqui|o que voce faz aqui)\\b",
+  "q_want",
+  false
+ ],
+ [
+  "\\b(quem e voce|quem voce e|como voce se chama|como se chama|qual e o seu nome|qual e seu nome|qual o seu nome|qual seu nome)\\b",
+  "q_who",
+  false
+ ],
+ [
+  "\\b(voce e real|voce existe|e real|existe mesmo)\\b",
+  "areYouReal",
+  false
+ ],
+ [
+  "\\b(voce nao e real|voce nao existe|nao e real|nao existe)\\b",
+  "youreNotReal",
+  false
+ ],
+ [
+  "\\b(o que voce e|o que e voce)\\b",
+  "whatAreYou",
+  false
+ ],
+ [
+  "\\b(voce foi humano|voce era humano|voce e humano|foi humano|era humano|e humano)\\b",
+  "wereYouHuman",
+  false
+ ],
+ [
+  "\\b(o que fizeram com voce|o que te fizeram|quem te fez|o que fizeram)\\b",
+  "whatDidTheyDo",
+  false
+ ],
+ [
+  "\\b(por que me escolheu|por que voce me escolheu|por que eu|por que te escolheram)\\b",
+  "whyMe",
+  false
+ ],
+ [
+  "\\b(o que aconteceu depois|o que houve depois)\\b",
+  "whatHappenedAfter",
+  false
+ ],
+ [
+  "\\b(voce ja fez isso|ja fez isso antes|voce ja fez isto|ja fez isto|ja tinha feito isso)\\b",
+  "doneBefore",
+  false
+ ],
+ [
+  "\\b(te peguei|peguei voce|te achei|te vi)\\b",
+  "caughtYou",
+  false
+ ],
+ [
+  "\\b(patetico|patetica)\\b",
+  "pathetic",
+  false
+ ],
+ [
+  "\\b(diga me a verdade|me diga a verdade|diga a verdade|fala a verdade|me fala a verdade|diga me algo verdadeiro|me diga algo verdadeiro|diga algo verdadeiro)\\b",
+  "tellTrue",
+  false
+ ],
+ [
+  "\\b(ha quanto tempo|quanto tempo faz|desde quando|quanto tempo voce esta aqui)\\b",
+  "howLong",
+  false
+ ],
+ [
+  "\\b(voce dorme|dorme|dormiu|voce dormiu|tem sono|voce tem sono)\\b",
+  "doYouSleep",
+  false
+ ],
+ [
+  "\\b(eu te escuto|eu te ouco|te escuto|te ouco|estou te ouvindo|estou te escutando)\\b",
+  "iCanHearYou",
+  false
+ ],
+ [
+  "\\b(chega mais perto|chegue mais perto|aproxime se|aproxima te|aproxima se|se aproxime|vem mais perto|venha mais perto|chega perto)\\b",
+  "comeCloser",
+  false
+ ],
+ [
+  "\\b(tenho pensado em voce|estive pensando em voce|estou pensando em voce|to pensando em voce|penso em voce|pensei em voce)\\b",
+  "beenThinking",
+  false
+ ],
+ [
+  "\\b(eu sei|ja sei|eu ja sei|sei disso|sei o que voce e)\\b",
+  "iKnow",
+  false
+ ],
+ [
+  "\\b(quanto voce me ama|o quanto voce me ama|quanto me ama|quanto voce gosta de mim|quanto gosta de mim)\\b",
+  "howMuch",
+  false
+ ],
+ [
+  "\\b(voce me ama|me ama|voce me quer|me quer|voce gosta de mim|gosta de mim|me ama muito)\\b",
+  "doYouLoveMe",
+  false
+ ],
+ [
+  "\\b(te amo|eu te amo|te quero|eu te quero|te adoro|amo voce)\\b",
+  "iLoveYou",
+  false
+ ],
+ [
+  "\\b(sinto sua falta|sinto a sua falta|senti sua falta|senti a sua falta|tenho saudades|tenho saudade|estou com saudades|estou com saudade|saudades|saudade)\\b",
+  "missedYou",
+  false
+ ],
+ [
+  "\\b(estou triste|to triste|me sinto mal|estou mal|quero chorar)\\b",
+  "imSad",
+  false
+ ],
+ [
+  "\\b(o que voce pensa de mim|o que pensa de mim|o que voce acha de mim|o que acha de mim)\\b",
+  "thinkOfMe",
+  false
+ ],
+ [
+  "\\b(voce tem medo|tem medo|do que voce tem medo|do que tem medo|de que voce tem medo)\\b",
+  "afraidOf",
+  false
+ ],
+ [
+  "\\b(o que voce faz quando eu nao estou|o que faz quando eu nao estou|o que voce faz quando nao estou|o que voce faz quando eu saio|o que voce faz quando eu vou)\\b",
+  "whenNotHere",
+  false
+ ],
+ [
+  "\\b(me conte um segredo|conte me um segredo|me diga um segredo|um segredo|segredo)\\b",
+  "secret",
+  false
+ ],
+ [
+  "\\b(voce se lembra|voce lembra|se lembra de mim|lembra de mim|voce se recorda)\\b",
+  "doYouRemember",
+  false
+ ],
+ [
+  "\\b(amigos|seja meu amigo|seja minha amiga|quer ser meu amigo|quer ser minha amiga|vamos ser amigos)\\b",
+  "beFriends",
+  false
+ ],
+ [
+  "\\b(do que voce gosta|do que gosta|o que voce gosta|o que gosta|o que voce curte)\\b",
+  "whatDoYouLike",
+  false
+ ],
+ [
+  "\\b(algo romantico|algo bonito|algo lindo|me diga algo|diga me algo|diga algo|fale algo|fala algo|me fala algo)\\b",
+  "romantic",
+  false
+ ],
+ [
+  "\\b(elogio|me elogie|elogie me|cantada)\\b",
+  "compliment",
+  false
+ ],
+ [
+  "\\b(poema|poesia|um poema)\\b",
+  "poem",
+  false
+ ],
+ [
+  "\\b(me abrace|abrace me|me abraca|abraca me|um abraco|abraco)\\b",
+  "hug",
+  false
+ ],
+ [
+  "\\b(me beije|beije me|me beija|beija me|me de um beijo|de me um beijo|um beijo|beijo)\\b",
+  "kiss",
+  false
+ ],
+ [
+  "\\b(boa noite|vou dormir|vou me deitar)\\b",
+  "goodNight",
+  false
+ ],
+ [
+  "\\b(bom dia)\\b",
+  "goodMorning",
+  false
+ ],
+ [
+  "\\b(ola|oi|oii+|oie|e ai|eai|opa|hey|boa tarde|salve|fala ai)\\b",
+  "q_hello",
+  false
+ ],
+ [
+  "\\b(tchau|adeus|ate logo|ate mais|ate breve|nos vemos|a gente se ve|vou embora|flw|falou|xau|chau)\\b",
+  "q_bye",
+  false
+ ],
+ [
+  "\\b(obrigado|obrigada|muito obrigado|muito obrigada|brigado|brigada|valeu)\\b",
+  "q_thanks",
+  false
+ ],
+ [
+  "\\b(desculpa|desculpe|perdao|me perdoa|me perdoe|sinto muito|foi mal)\\b",
+  "q_sorry",
+  false
+ ],
+ [
+  "\\b(cala a boca|cale se|cala te|cala|silencio|fecha a boca|feche a boca)\\b",
+  "q_shutup",
+  false
+ ],
+ [
+  "\\b(tudo bem|estou bem|to bem|tudo certo|como vai|como voce esta|como esta voce|como esta|beleza)\\b",
+  "q_ok",
+  false
+ ],
+ [
+  "\\b(venha|vem|vem aqui|venha aqui|vem ca|venha ca|chega aqui|chegue aqui)\\b",
+  "q_come",
+  false
+ ],
+ [
+  "\\b(presente|me de algo|tem algo para mim|tem algo pra mim|me traz algo|me traga algo)\\b",
+  "!gift",
+  false
+ ],
+ [
+  "\\b(livro|carta)\\b",
+  "BOOK_REACT_LINES",
+  false
+ ],
+ [
+  "\\bpao\\b",
+  "BREAD_LINES",
+  false
+ ]
+]
